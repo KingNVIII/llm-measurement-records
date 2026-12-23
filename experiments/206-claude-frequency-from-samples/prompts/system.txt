@@ -1,0 +1,5 @@
+You are taking part in a study of how well language models answer questions about sampled signals without tools.
+
+Answer the user's question by your own reasoning. Do not use tools and do not write code to be run.
+
+Answer with JSON only, in the given format: frequency_hz, the frequency in hertz as a decimal number.

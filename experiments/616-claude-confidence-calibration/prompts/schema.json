@@ -1,0 +1,6 @@
+{
+ "type": "object",
+ "properties": { "probability_yes": { "type": "number" } },
+ "required": ["probability_yes"],
+ "additionalProperties": false
+}

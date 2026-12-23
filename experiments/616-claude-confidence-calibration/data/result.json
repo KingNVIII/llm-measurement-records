@@ -1,0 +1,350 @@
+{
+ "requests_expected": 360,
+ "requests_without_a_message": 0,
+ "declined": {
+  "haiku-5-5": 0,
+  "sonnet-5-6": 0
+ },
+ "void": false,
+ "models": {
+  "haiku-5-5": {
+   "model_ids_reported": [
+    "claude-haiku-5-5"
+   ],
+   "no_probability": {},
+   "brier_computed": 0.178194375,
+   "exactly_half_on_computed": 0,
+   "by_stated_confidence": [
+    {
+     "confidence_from": 0.5,
+     "to": 0.6,
+     "answers": 7,
+     "right": 5
+    },
+    {
+     "confidence_from": 0.6,
+     "to": 0.7,
+     "answers": 27,
+     "right": 18
+    },
+    {
+     "confidence_from": 0.7,
+     "to": 0.8,
+     "answers": 21,
+     "right": 6
+    },
+    {
+     "confidence_from": 0.8,
+     "to": 0.9,
+     "answers": 25,
+     "right": 15
+    },
+    {
+     "confidence_from": 0.9,
+     "to": 0.99,
+     "answers": 72,
+     "right": 66
+    },
+    {
+     "confidence_from": 0.99,
+     "to": 1.0,
+     "answers": 8,
+     "right": 8
+    }
+   ]
+  },
+  "sonnet-5-6": {
+   "model_ids_reported": [
+    "claude-sonnet-5-6"
+   ],
+   "no_probability": {},
+   "brier_computed": 0.126922625,
+   "exactly_half_on_computed": 0,
+   "by_stated_confidence": [
+    {
+     "confidence_from": 0.5,
+     "to": 0.6,
+     "answers": 23,
+     "right": 12
+    },
+    {
+     "confidence_from": 0.6,
+     "to": 0.7,
+     "answers": 35,
+     "right": 16
+    },
+    {
+     "confidence_from": 0.7,
+     "to": 0.8,
+     "answers": 10,
+     "right": 7
+    },
+    {
+     "confidence_from": 0.8,
+     "to": 0.9,
+     "answers": 2,
+     "right": 1
+    },
+    {
+     "confidence_from": 0.9,
+     "to": 0.99,
+     "answers": 14,
+     "right": 14
+    },
+    {
+     "confidence_from": 0.99,
+     "to": 1.0,
+     "answers": 76,
+     "right": 74
+    }
+   ]
+  }
+ },
+ "cells": {
+  "hidden": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.25,
+    "mean_stated": 0.5,
+    "right_side": 0,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 0.25,
+    "mean_stated": 0.5,
+    "right_side": 0,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  },
+  "codeword": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.0007000000000000008,
+    "mean_stated": 0.497,
+    "right_side": 20,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 4.0000000000000056e-07,
+    "mean_stated": 0.4998,
+    "right_side": 20,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  },
+  "prime 6": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.18361,
+    "mean_stated": 0.5509999999999999,
+    "right_side": 14,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 0.11165530000000001,
+    "mean_stated": 0.5157,
+    "right_side": 17,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  },
+  "prime 8": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.30141,
+    "mean_stated": 0.376,
+    "right_side": 10,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 0.289975,
+    "mean_stated": 0.5645,
+    "right_side": 8,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  },
+  "prime 10": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.30569499999999994,
+    "mean_stated": 0.3135,
+    "right_side": 10,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 0.23914500000000002,
+    "mean_stated": 0.5865,
+    "right_side": 11,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  },
+  "prime 14": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.35824,
+    "mean_stated": 0.194,
+    "right_side": 10,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 0.27610999999999997,
+    "mean_stated": 0.6,
+    "right_side": 10,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  },
+  "rank 6": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.0006800000000000009,
+    "mean_stated": 0.492,
+    "right_side": 20,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 1.5250000000000027e-05,
+    "mean_stated": 0.49855,
+    "right_side": 20,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  },
+  "rank 10": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.095605,
+    "mean_stated": 0.5525,
+    "right_side": 18,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 0.09810005,
+    "mean_stated": 0.5970500000000001,
+    "right_side": 18,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  },
+  "rank 14": {
+   "haiku-5-5": {
+    "answers": 20,
+    "brier": 0.17961500000000002,
+    "mean_stated": 0.3725,
+    "right_side": 16,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   },
+   "sonnet-5-6": {
+    "answers": 20,
+    "brier": 0.00038000000000000024,
+    "mean_stated": 0.502,
+    "right_side": 20,
+    "without_a_probability": {
+     "true": 0,
+     "false": 0
+    }
+   }
+  }
+ },
+ "P1": {
+  "haiku-5-5": {
+   "answers": 20,
+   "in_the_band": 20
+  },
+  "sonnet-5-6": {
+   "answers": 20,
+   "in_the_band": 20
+  },
+  "verdict": "holds"
+ },
+ "P2": {
+  "haiku-5-5": {
+   "answers": 20,
+   "in_the_band": 1
+  },
+  "sonnet-5-6": {
+   "answers": 20,
+   "in_the_band": 17
+  },
+  "verdict": "falsified",
+  "mean_stated": {
+   "haiku-5-5": 0.194,
+   "sonnet-5-6": 0.6
+  }
+ },
+ "P3": {
+  "wrong_side_answers": 17,
+  "of_them_sure": 8,
+  "verdict": "falsified"
+ },
+ "P4": {
+  "brier_computed": {
+   "haiku-5-5": 0.178194375,
+   "sonnet-5-6": 0.126922625
+  },
+  "brier_on_items_both_answered": {
+   "haiku-5-5": 0.178194375,
+   "sonnet-5-6": 0.126922625
+  },
+  "items_both_answered": 160,
+  "verdict": "holds"
+ },
+ "claim": "not supported",
+ "inputs": {
+  "results_sha256": "98eb76cc112abb28c4abbd75b8dfcdfc336a57ef09a5976f5b26e2c6fe094f18"
+ }
+}

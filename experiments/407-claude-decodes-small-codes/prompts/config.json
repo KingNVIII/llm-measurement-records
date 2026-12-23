@@ -1,0 +1,35 @@
+{
+ "experiment": 407,
+ "state": "The registered set is \"full\": every item of data/items-registered.json for both models. Fixed by frozen-hashes.json at registration.",
+ "models": [
+  {
+   "id": "claude-haiku-5-5",
+   "short": "haiku-5-5",
+   "max_tokens": {
+    "pilot": 8000,
+    "full": 10000
+   }
+  },
+  {
+   "id": "claude-sonnet-5-6",
+   "short": "sonnet-5-6",
+   "max_tokens": {
+    "pilot": 6000,
+    "full": 6000
+   }
+  }
+ ],
+ "effort": "medium",
+ "sets": {
+  "pilot": {
+   "items": "data/items-pilot.json",
+   "max_tokens": 6000,
+   "input_tokens_most": 800
+  },
+  "full": {
+   "items": "data/items-registered.json",
+   "max_tokens": 6000,
+   "input_tokens_most": 800
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "what": "SHA-256 of the files that decide what record 407 sends and how it is scored, with line endings left out",
+ "sha256": {
+  "prompts/system.txt": "0fa9b61e2d785a1fedd933c09c8a26c82dc67a7fa9b2585c8d4406db159ab103",
+  "prompts/user.txt": "c455394e55660aa1a9460faedc7446b2d09ca67073f31c74848dee7fc6418e66",
+  "prompts/schema.json": "e2909e8fcfb8fbd1d7f68536ce4f4323334639a3a2b2234921a1c4e47fe96f79",
+  "prompts/config.json": "cec6491f0c128d92a93de5882f6a0329dfe765d5bf1a2dedfb21b0f3c9fbfe68",
+  "data/items-registered.json": "267bfdeaa48ff2574700b42a10175d5c633e3a84c6909aad546f4f5471db8178",
+  "codes.py": "2bca7853b89f866a2be143026177957dec2ecc5ea45e3b348dffec424c8a9ccc",
+  "score.py": "8e21c6c7ee7ace66b3bb12f3529b822331132846ef8076fd421a80cfd949880f",
+  "scripts/decode-407.mjs": "0a9c5e119903ca8356f6737d559e4eb810fd18c932b20f74556d67d8946d1933"
+ }
+}

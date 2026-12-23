@@ -1,0 +1,6 @@
+{
+ "type": "object",
+ "properties": { "frequency_hz": { "type": "number" } },
+ "required": ["frequency_hz"],
+ "additionalProperties": false
+}

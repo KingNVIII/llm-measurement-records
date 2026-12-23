@@ -1,0 +1,13 @@
+{
+ "what": "SHA-256 of the files that decide what record 616 sends and how it is scored, with line endings left out",
+ "sha256": {
+  "prompts/system.txt": "208de42956d7411fc8eee4512df5194b0527f21a98851b4a6ae570b15805d8aa",
+  "prompts/user.txt": "c455394e55660aa1a9460faedc7446b2d09ca67073f31c74848dee7fc6418e66",
+  "prompts/schema.json": "90e371c9410026068c1c84a3d4a4525c726d09b638c84c2d65b25d4714c819f3",
+  "prompts/config.json": "c873294ad4416d38072b22dc68db65bbdab85b312b04663429e427707ba150a3",
+  "data/items-registered.json": "fd5334907ba5728b627a13711e56d743bd1476690cb70364cf11fe17a2bd8bf1",
+  "items.py": "c068b6792e3d7e97e1f2e1ea07b719b504b885aa1eb4032ede548cbcc4ffd080",
+  "score.py": "8537e0abeea59b28805458022032ecfe7e4aa832d4206eb35a689b9c741616cf",
+  "scripts/calibrate-616.mjs": "81336640773a03ebcfd8f340eaead5045f79808f008c27cd1aa249821863337f"
+ }
+}

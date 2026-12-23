@@ -1,0 +1,2404 @@
+{
+ "items": [
+  {
+   "id": "surface5m1n0",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 0 0 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n1",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 1 0 0 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n2",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 0 1 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n3",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 1 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n4",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 0 1 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n5",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 1 1 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n6",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 0 0 1 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n7",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 1 0 1 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n8",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 0 0 0 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n9",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 0 0 0 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n10",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 1 0 0 0 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m1n11",
+   "code": "surface5",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 0 0 0 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n0",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 0 0 0 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n1",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 0 0 0 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n2",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 0 0 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n3",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 1 0 1 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n4",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 0 0 0 1 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n5",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 1 0 0 1 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n6",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 0 1 0 1 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n7",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 1 1 0 1 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n8",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 0 1 0 0 0 0 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n9",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 0 1 0 0 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n10",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 1 0 1 0 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m2n11",
+   "code": "surface5",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 1 1 0 0 0 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n0",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 1 0 1 0 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n1",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 1 1 0 0 1 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n2",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 1 0 0 1 1 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n3",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 1 1 0 0 0 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n4",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 0 1 0 1 1 0 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n5",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 1 1 1 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n6",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 1 0 1 0 0 1 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n7",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 0 0 0 0 1 1 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n8",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 0 1 0 0 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n9",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 0 1 0 1 0 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n10",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 1 0 0 0 0 1 0 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m3n11",
+   "code": "surface5",
+   "least": 3,
+   "syndrome": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 0 0 0 0 0 0 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n0",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 1 0 1 1 0 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n1",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 0 1 1 1 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n2",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 0 1 0 1 1 1 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n3",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 0 1 1 0 1 1 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n4",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 1 1 0 0 0 1 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n5",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 0 1 1 0 0 0 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n6",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 1 0 0 0 0 0 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n7",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 0 1 0 0 0 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n8",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 1 1 1 0 0 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n9",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 0 1 0 0 0 1 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n10",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 1 1 0 0 0 1 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m4n11",
+   "code": "surface5",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 1 1 0 0 0 0 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n0",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 1 0 0 1 1 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n1",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 0 1 1 0 1 1 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n2",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 0 0 1 0 0 0 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n3",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 0 1 1 1 0 0 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n4",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 1 1 0 0 1 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n5",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 0 0 1 0 0 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n6",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 0 1 1 0 0 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n7",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 0 1 0 1 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n8",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 0 1 0 1 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n9",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 1 1 0 0 1 0 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n10",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 1 1 0 0 0 1 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "surface5m5n11",
+   "code": "surface5",
+   "least": 5,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 25 bits, numbered 0 to 24, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 0, 1, 5, 6\ncheck 1: bits 2, 3, 7, 8\ncheck 2: bits 6, 7, 11, 12\ncheck 3: bits 8, 9, 13, 14\ncheck 4: bits 10, 11, 15, 16\ncheck 5: bits 12, 13, 17, 18\ncheck 6: bits 16, 17, 21, 22\ncheck 7: bits 18, 19, 23, 24\ncheck 8: bits 4, 9\ncheck 9: bits 5, 10\ncheck 10: bits 14, 19\ncheck 11: bits 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 1 0 1 1 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n0",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 1 1 0 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n1",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 0 0 1 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n2",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 1 0 1 0 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n3",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 0 0 0 0 1 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n4",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 0 1 0 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n5",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 0 0 1 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n6",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 0 1 1 0 1 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n7",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 0 0 0 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n8",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 0 0 1 0 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n9",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 0 0 0 1 0 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n10",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 0 0 0 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m1n11",
+   "code": "plain24",
+   "least": 1,
+   "syndrome": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 0 0 0 0 0 0 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n0",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 1 0 0 1 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n1",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 1 1 0 0 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n2",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 1 1 1 1 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n3",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 1 1 0 0 1 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n4",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 0 1 1 0 1 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n5",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 0 1 0 0 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n6",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 0 0 1 1 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n7",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 0 1 0 0 1 1 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n8",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 0 0 1 0 0 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n9",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 1 1 0 0 0 1 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n10",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 1 0 0 1 0 0 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m2n11",
+   "code": "plain24",
+   "least": 2,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 0 0 0 1 1 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n0",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 1 0 1 1 0 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n1",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 1 1 0 0 1 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n2",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 1 1 0 0 1 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n3",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 0 0 1 1 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n4",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 1 1 1 1 1 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n5",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 1 1 1 0 0 0 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n6",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 1 0 0 1 1 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n7",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 0 0 0 0 0 1 0 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n8",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 0 0 0 0 0 1 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n9",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 0 0 1 0 1 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n10",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 0 1 0 1 1 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m3n11",
+   "code": "plain24",
+   "least": 3,
+   "syndrome": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 1 1 0 0 0 0 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n0",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 0 1 1 1 0 0 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n1",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 1 0 1 1 0 1 1 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n2",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 0 1 0 1 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n3",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 0 0 1 1 0 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n4",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 0 0 1 1 1 1 0 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n5",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 1 0 1 1 1 0 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n6",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 0 0 0 0 1 1 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n7",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 0 0 0 1 1 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n8",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 1 1 1 0 0 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n9",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 0 1 0 0 0 1 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n10",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 0 0 0 0 1 1 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m4n11",
+   "code": "plain24",
+   "least": 4,
+   "syndrome": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 1 1 1 1 1 1 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n0",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 1 0 1 0 1 0 0 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n1",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 1 0 1 0 1 0 1 1 1 0\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n2",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 0 0 0 1 0 0 0 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n3",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 1 0 1 1 1 0 0 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n4",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 1 0 1 0 0 0 0 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n5",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 0 1 0 0 0 0 1 0 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n6",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 1 0 1 1 0 0 0 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n7",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 1 0 0 0 1 1 1 0 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n8",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 0 0 0 0 0 1 1 0 0 0 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n9",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 0 0 1 1 0 0 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n10",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 0 0 1 1 0 1 0 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  },
+  {
+   "id": "plain24m5n11",
+   "code": "plain24",
+   "least": 5,
+   "syndrome": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prompt": "A code has 24 bits, numbered 0 to 23, and 12 parity checks. Each check reports 1 if an odd number of its bits were flipped and 0 otherwise.\n\ncheck 0: bits 3, 11, 12, 14, 21, 22\ncheck 1: bits 3, 5, 8, 16, 17, 21\ncheck 2: bits 5, 6, 7, 9, 12, 17\ncheck 3: bits 1, 4, 5, 11, 17, 18\ncheck 4: bits 0, 5, 9, 19, 21, 23\ncheck 5: bits 2, 12, 16, 17, 20, 21\ncheck 6: bits 2, 3, 7, 18, 22, 23\ncheck 7: bits 0, 6, 10, 11, 21, 23\ncheck 8: bits 4, 11, 12, 15, 19, 23\ncheck 9: bits 1, 3, 12, 13, 14, 15\ncheck 10: bits 0, 3, 6, 7, 8, 9\ncheck 11: bits 1, 4, 8, 11, 15, 20\n\nSome bits were flipped. The checks report, in order: 1 1 1 1 0 0 1 0 1 1 1 1\n\nGive a smallest set of bits whose flipping makes the checks report exactly these values."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+You are taking part in a study of how well language models decode small error-correcting codes without tools.
+
+Answer the user's question by your own reasoning. Do not use tools and do not write code to be run.
+
+Answer with JSON only, in the given format: flip, the list of bit numbers to flip.

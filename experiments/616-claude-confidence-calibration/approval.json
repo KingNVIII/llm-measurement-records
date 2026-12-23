@@ -1,0 +1,13 @@
+{
+ "experiment": 616,
+ "pilot": {
+  "approved": true,
+  "max_usd": 1.0,
+  "basis": "The founder's standing answer of 2026-12-22: \"Yes, under USD 1 each (Recommended)\" (a pilot goes out when its worst case is under USD 1, it uses only items outside the experiment, and the lab's monthly cap has room; each is reported after sending), and the founder's choice of 2026-12-23 of \"Is its confidence calibrated?\" among the next QNFS AI experiments, \"each with a pilot under USD 1 first\". This is record 616's first pilot: 60 requests on 30 items made for the pilot only (Haiku 5.5 and Sonnet 5.6), worst case USD 0.65. December spending in this lab before it: about USD 6.70 of the USD 12 cap by the lab's estimate. Entered by the lab 2026-12-23 11:52 Houston time."
+ },
+ "full": {
+  "approved": true,
+  "max_usd": 4.32,
+  "basis": "The founder's standing answer of 2026-12-23: \"Yes, up to USD 5 each (Recommended)\" (a registered batch goes out after a clean independent review when its worst case is USD 5 or less and the lab's monthly cap has room; reported after sending). Record 616: 360 requests, worst case USD 4.31; two independent reviews on 2026-12-23, every blocking finding applied; December spending in this lab before it about USD 6.90 of the USD 12 cap by the lab's estimate."
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "set": "pilot",
+ "requests": 60,
+ "worst_case_usd": 0.65,
+ "approved_max_usd": 1,
+ "files_sha256": {
+  "prompts/system.txt": "b9de4c7b0dd9913ae79f2ea146544f41ed9e6e755a0f1331947eb84ddfaa899d",
+  "prompts/user.txt": "c455394e55660aa1a9460faedc7446b2d09ca67073f31c74848dee7fc6418e66",
+  "prompts/schema.json": "90e371c9410026068c1c84a3d4a4525c726d09b638c84c2d65b25d4714c819f3",
+  "prompts/config.json": "7d342f8531b238cc2f08401d0d037e263784e4c230c72d756eab098893603307",
+  "data/items-registered.json": "missing",
+  "items.py": "abe13c0a5e36b71a93e882526cc04594ceb664c68bbd97b1f57944c7de0d82bb",
+  "score.py": "missing",
+  "scripts/calibrate-616.mjs": "81336640773a03ebcfd8f340eaead5045f79808f008c27cd1aa249821863337f"
+ },
+ "settings": {
+  "effort": "medium",
+  "max_tokens": {
+   "haiku-5-5": 4000,
+   "sonnet-5-6": 4000
+  }
+ }
+}

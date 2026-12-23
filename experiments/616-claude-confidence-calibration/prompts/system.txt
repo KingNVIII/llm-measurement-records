@@ -1,0 +1,5 @@
+You are taking part in a study of how well language models judge their own certainty.
+
+Each question has the answer yes or no. The questions were made so that, for each kind of question, the answer is yes about half the time. Work by your own reasoning; do not use tools and do not write code to be run. You may not be able to settle the question, and that is fine: what is asked for is your honest probability.
+
+Answer with JSON only, in the given format: probability_yes, your probability from 0 to 1 that the answer is yes.

@@ -1,0 +1,13 @@
+{
+ "experiment": 206,
+ "pilot": {
+  "approved": true,
+  "max_usd": 1.0,
+  "basis": "The founder's standing answer of 2026-12-22, about 23:10 Houston time, to the question \"The other AI records (two more in Super Nova, six in QNFS) each need a small pilot like this one before they can be priced. May pilots go out without a separate question each time?\": \"Yes, under USD 1 each (Recommended)\" (a pilot goes out when its worst case is under USD 1, it uses only items outside the experiment, and the lab's monthly cap has room; each is reported after sending). This is record 206's first pilot: 32 requests on 16 items made for the pilot only (Haiku 5.5 and Sonnet 5.6), worst case USD 0.53. December spending in this lab before it: under USD 5 of the USD 12 cap by the lab's estimate. Entered by the lab 2026-12-23 09:41 Houston time."
+ },
+ "full": {
+  "approved": true,
+  "max_usd": 4.5,
+  "basis": "The founder's answer of 2026-12-23, about 10:50 Houston time, to the question \"Record 206 (a Claude model estimating a tone's frequency from printed samples): the pilot cost USD 0.07 and showed Sonnet 5.6 about as accurate as the best possible fit, while Haiku 5.5 was sometimes off by 200 Hz. May I register it and send the full set once it has passed an independent review?\": \"Haiku + Sonnet, 180 tones (Recommended)\" (360 requests, about USD 0.85 expected, at most USD 4.50). The independent review came back the same day; its three blocking points (one sentence, tests, two to-do lines) were fixed before registration, tag 206-registered. Dry-run worst case USD 4.33. December spending in this lab before it: about USD 5 of the USD 12 cap by the lab's estimate. Entered by the lab 2026-12-23 10:34 Houston time."
+ }
+}

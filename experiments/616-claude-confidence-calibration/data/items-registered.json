@@ -1,0 +1,10884 @@
+{
+ "items": [
+  {
+   "id": "r000",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 1 1 0 1 0 1 1 0 1 0 0 0 0\n1 0 0 1 0 1 0 1 0 0 1 0 0 0\n0 0 0 0 0 1 0 0 1 1 1 1 1 1\n0 1 1 0 1 0 1 1 1 1 0 0 0 1\n1 0 1 0 0 1 1 1 1 0 0 0 0 0\n1 0 1 1 1 0 0 1 1 0 1 0 1 1\n0 0 1 1 1 1 0 1 1 0 0 0 1 0\n0 0 1 1 0 1 0 0 0 0 1 1 0 1\n0 0 0 1 1 1 1 1 0 1 1 0 0 1\n1 1 0 1 1 1 1 1 0 0 1 1 1 0\n1 1 1 0 0 1 1 0 0 0 1 0 1 0\n1 1 0 1 1 0 1 0 1 1 0 0 0 0\n1 0 0 0 0 0 1 1 0 0 1 0 0 1\n0 1 0 0 0 0 0 0 1 0 0 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r001",
+   "family": "prime",
+   "shown": {
+    "n": 9224607463
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 9224607463 a prime number?"
+  },
+  {
+   "id": "r002",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n1 1 1 0 0 1\n1 0 1 0 0 1\n1 1 0 0 1 1\n1 0 0 1 0 0\n0 1 1 0 0 0\n0 1 1 1 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r003",
+   "family": "prime",
+   "shown": {
+    "n": 5751588229
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 5751588229 a prime number?"
+  },
+  {
+   "id": "r004",
+   "family": "prime",
+   "shown": {
+    "n": 30231155751949
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 30231155751949 a prime number?"
+  },
+  {
+   "id": "r005",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "checks": [
+     [
+      1,
+      2,
+      4,
+      5,
+      10
+     ],
+     [
+      3,
+      6,
+      9,
+      11,
+      12
+     ],
+     [
+      3,
+      5,
+      6,
+      7,
+      9
+     ],
+     [
+      0,
+      7,
+      9,
+      10,
+      13
+     ],
+     [
+      2,
+      7,
+      10,
+      11,
+      12
+     ],
+     [
+      0,
+      1,
+      5,
+      6,
+      11
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 1 1 0 1 1 0 1 0 0 0 1 1 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 1, 2, 4, 5, 10\ncheck 1: bits 3, 6, 9, 11, 12\ncheck 2: bits 3, 5, 6, 7, 9\ncheck 3: bits 0, 7, 9, 10, 13\ncheck 4: bits 2, 7, 10, 11, 12\ncheck 5: bits 0, 1, 5, 6, 11\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r006",
+   "family": "prime",
+   "shown": {
+    "n": 20505983
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 20505983 a prime number?"
+  },
+  {
+   "id": "r007",
+   "family": "prime",
+   "shown": {
+    "n": 4947667807
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 4947667807 a prime number?"
+  },
+  {
+   "id": "r008",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 1 0 0 0 0 1 1 0\n1 1 0 0 0 0 0 0 1 0\n1 1 1 1 1 0 1 1 1 1\n0 1 1 1 0 0 0 1 0 1\n0 0 1 1 1 1 1 0 0 1\n1 1 1 1 1 1 0 1 1 1\n0 0 0 0 1 1 0 0 0 0\n1 1 1 0 1 1 0 1 1 0\n0 1 0 0 1 1 1 0 0 0\n0 0 0 0 0 1 0 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r009",
+   "family": "hidden",
+   "shown": {
+    "k": 8696
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 8696 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r010",
+   "family": "prime",
+   "shown": {
+    "n": 19262050354847
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 19262050354847 a prime number?"
+  },
+  {
+   "id": "r011",
+   "family": "prime",
+   "shown": {
+    "n": 135437
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 135437 a prime number?"
+  },
+  {
+   "id": "r012",
+   "family": "hidden",
+   "shown": {
+    "k": 3742
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 3742 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r013",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 0 1 0 1 1\n1 0 1 0 0 1\n1 0 1 1 0 1\n0 0 1 0 0 0\n1 1 1 1 0 1\n1 1 0 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r014",
+   "family": "hidden",
+   "shown": {
+    "k": 4926
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 4926 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r015",
+   "family": "prime",
+   "shown": {
+    "n": 765481
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 765481 a prime number?"
+  },
+  {
+   "id": "r016",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 0 0 0 1 1\n0 1 1 0 1 0\n0 1 0 1 0 1\n0 0 1 0 0 0\n1 1 0 0 0 1\n0 0 1 1 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r017",
+   "family": "prime",
+   "shown": {
+    "n": 144943
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 144943 a prime number?"
+  },
+  {
+   "id": "r018",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 0 0 0 0 1 0 0 0 0\n0 0 0 0 0 1 1 1 1 1\n0 0 0 1 0 1 1 1 0 0\n1 0 1 0 1 1 1 0 1 0\n1 1 0 0 1 0 1 1 1 1\n1 0 1 1 1 0 1 0 1 1\n0 1 0 0 0 0 1 1 1 1\n1 1 1 0 0 0 1 1 1 1\n1 1 0 0 1 1 0 1 0 0\n1 0 0 0 0 0 0 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r019",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     [
+      0,
+      1,
+      5,
+      8,
+      11
+     ],
+     [
+      0,
+      2,
+      4,
+      5,
+      13
+     ],
+     [
+      0,
+      3,
+      5,
+      11,
+      13
+     ],
+     [
+      1,
+      2,
+      7,
+      10,
+      12
+     ],
+     [
+      0,
+      2,
+      3,
+      5,
+      10
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 0 0 1 0 0 0 0 0 0 0 1 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 2, 4, 6, 8, 10\ncheck 1: bits 0, 1, 5, 8, 11\ncheck 2: bits 0, 2, 4, 5, 13\ncheck 3: bits 0, 3, 5, 11, 13\ncheck 4: bits 1, 2, 7, 10, 12\ncheck 5: bits 0, 2, 3, 5, 10\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r020",
+   "family": "prime",
+   "shown": {
+    "n": 17630957608487
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 17630957608487 a prime number?"
+  },
+  {
+   "id": "r021",
+   "family": "prime",
+   "shown": {
+    "n": 402419
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 402419 a prime number?"
+  },
+  {
+   "id": "r022",
+   "family": "prime",
+   "shown": {
+    "n": 21809209
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 21809209 a prime number?"
+  },
+  {
+   "id": "r023",
+   "family": "prime",
+   "shown": {
+    "n": 32442049
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 32442049 a prime number?"
+  },
+  {
+   "id": "r024",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      0,
+      4,
+      6,
+      11,
+      13
+     ],
+     [
+      4,
+      5,
+      6,
+      8,
+      13
+     ],
+     [
+      1,
+      7,
+      9,
+      11,
+      12
+     ],
+     [
+      3,
+      5,
+      8,
+      9,
+      13
+     ],
+     [
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     [
+      0,
+      4,
+      6,
+      8,
+      13
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 1 1 1 1 1 0 1 0 0 0 0 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 4, 6, 11, 13\ncheck 1: bits 4, 5, 6, 8, 13\ncheck 2: bits 1, 7, 9, 11, 12\ncheck 3: bits 3, 5, 8, 9, 13\ncheck 4: bits 3, 4, 5, 7, 8\ncheck 5: bits 0, 4, 6, 8, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r025",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      1,
+      4,
+      6,
+      11,
+      12
+     ],
+     [
+      2,
+      3,
+      9,
+      10,
+      11
+     ],
+     [
+      0,
+      7,
+      8,
+      11,
+      12
+     ],
+     [
+      1,
+      4,
+      6,
+      12,
+      13
+     ],
+     [
+      2,
+      6,
+      8,
+      9,
+      11
+     ],
+     [
+      0,
+      1,
+      5,
+      6,
+      13
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 1 0 1 0 0 1 1 1 0 1 0 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 1, 4, 6, 11, 12\ncheck 1: bits 2, 3, 9, 10, 11\ncheck 2: bits 0, 7, 8, 11, 12\ncheck 3: bits 1, 4, 6, 12, 13\ncheck 4: bits 2, 6, 8, 9, 11\ncheck 5: bits 0, 1, 5, 6, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r026",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 0 1 0 1 0 0 0 0 0 1 0 0 0\n0 1 1 1 0 1 1 0 0 1 0 0 0 0\n1 0 1 0 0 1 1 0 1 1 0 0 0 0\n0 0 0 1 1 0 0 0 0 1 1 0 0 1\n0 1 0 0 1 1 0 0 1 0 1 1 1 1\n1 0 0 1 0 0 0 1 1 0 1 0 1 1\n0 1 0 1 1 1 0 0 0 1 0 1 0 1\n1 1 1 0 1 1 1 0 0 1 0 1 0 1\n1 1 0 0 0 1 1 1 0 0 1 1 1 1\n0 1 0 0 1 1 1 1 0 0 1 1 0 0\n0 1 0 1 1 1 0 0 1 1 0 0 0 0\n0 1 1 0 0 0 0 1 0 0 0 0 0 1\n0 1 1 1 1 0 1 0 1 0 1 0 0 0\n1 1 1 0 0 0 0 0 1 1 1 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r027",
+   "family": "prime",
+   "shown": {
+    "n": 140059
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 140059 a prime number?"
+  },
+  {
+   "id": "r028",
+   "family": "prime",
+   "shown": {
+    "n": 81946211
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 81946211 a prime number?"
+  },
+  {
+   "id": "r029",
+   "family": "prime",
+   "shown": {
+    "n": 59659507
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 59659507 a prime number?"
+  },
+  {
+   "id": "r030",
+   "family": "prime",
+   "shown": {
+    "n": 810989
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 810989 a prime number?"
+  },
+  {
+   "id": "r031",
+   "family": "hidden",
+   "shown": {
+    "k": 8278
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 8278 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r032",
+   "family": "prime",
+   "shown": {
+    "n": 645191
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 645191 a prime number?"
+  },
+  {
+   "id": "r033",
+   "family": "prime",
+   "shown": {
+    "n": 21082040733587
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 21082040733587 a prime number?"
+  },
+  {
+   "id": "r034",
+   "family": "prime",
+   "shown": {
+    "n": 934897
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 934897 a prime number?"
+  },
+  {
+   "id": "r035",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 1 1 1 0 1\n0 1 0 1 0 0\n1 0 0 0 1 1\n0 1 0 1 0 1\n0 1 1 0 1 0\n0 0 0 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r036",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "checks": [
+     [
+      3,
+      7,
+      8,
+      12,
+      13
+     ],
+     [
+      4,
+      7,
+      10,
+      12,
+      13
+     ],
+     [
+      1,
+      2,
+      6,
+      7,
+      13
+     ],
+     [
+      0,
+      5,
+      9,
+      11,
+      12
+     ],
+     [
+      3,
+      8,
+      10,
+      11,
+      13
+     ],
+     [
+      4,
+      8,
+      9,
+      12,
+      13
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 0 0 1 1 0 1 0 0 0 1 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 3, 7, 8, 12, 13\ncheck 1: bits 4, 7, 10, 12, 13\ncheck 2: bits 1, 2, 6, 7, 13\ncheck 3: bits 0, 5, 9, 11, 12\ncheck 4: bits 3, 8, 10, 11, 13\ncheck 5: bits 4, 8, 9, 12, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r037",
+   "family": "prime",
+   "shown": {
+    "n": 46182366212041
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 46182366212041 a prime number?"
+  },
+  {
+   "id": "r038",
+   "family": "prime",
+   "shown": {
+    "n": 859373
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 859373 a prime number?"
+  },
+  {
+   "id": "r039",
+   "family": "hidden",
+   "shown": {
+    "k": 6816
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 6816 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r040",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 1 0 0 0 1 0 0 0 1\n0 1 0 1 0 0 0 1 0 0\n0 1 0 1 0 1 1 0 1 0\n0 1 1 0 0 1 0 0 1 0\n1 0 1 1 1 0 1 1 1 0\n1 1 1 0 0 0 0 0 1 0\n1 0 1 0 1 0 0 0 1 1\n0 0 1 1 0 0 1 1 0 1\n1 0 0 1 0 1 0 1 0 1\n0 1 0 0 1 0 1 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r041",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 1 1 1 0 1 1 0 0 1\n0 1 1 1 0 0 1 1 1 0\n1 0 1 1 0 1 0 0 0 0\n0 0 0 1 0 0 1 1 1 0\n1 1 1 1 1 0 1 0 0 1\n0 0 1 1 0 0 1 0 1 1\n0 1 0 1 0 0 1 0 1 0\n1 1 0 0 1 0 0 1 0 1\n0 0 0 0 0 0 0 1 1 1\n0 0 0 0 1 0 0 1 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r042",
+   "family": "prime",
+   "shown": {
+    "n": 4797550577
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 4797550577 a prime number?"
+  },
+  {
+   "id": "r043",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 1 1 0 0 0\n0 1 1 1 0 0\n0 0 0 0 0 1\n1 1 0 0 0 0\n0 0 1 0 0 1\n1 1 0 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r044",
+   "family": "prime",
+   "shown": {
+    "n": 456149
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 456149 a prime number?"
+  },
+  {
+   "id": "r045",
+   "family": "prime",
+   "shown": {
+    "n": 6933243997
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 6933243997 a prime number?"
+  },
+  {
+   "id": "r046",
+   "family": "hidden",
+   "shown": {
+    "k": 7545
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 7545 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r047",
+   "family": "hidden",
+   "shown": {
+    "k": 5630
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 5630 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r048",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 0 1 1 0 0 1 0 1 1\n1 1 0 1 0 0 1 0 1 0\n0 0 1 0 0 1 1 0 0 0\n1 1 0 0 0 1 0 0 0 0\n1 0 0 1 1 0 1 0 1 0\n1 0 1 1 1 0 1 0 0 1\n0 0 1 0 1 0 1 1 1 1\n1 1 1 0 1 0 1 0 1 0\n0 1 1 0 0 0 0 1 0 0\n0 1 1 0 1 0 0 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r049",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 0 0 1 0 1 1 1 1 1 1 0 1 1\n1 1 1 0 1 0 1 0 0 0 0 0 1 1\n0 0 0 1 1 1 0 1 0 1 0 1 1 0\n0 1 1 1 1 0 1 0 0 1 0 0 0 0\n0 0 1 1 0 0 0 1 0 0 1 1 0 1\n0 1 1 0 0 0 1 0 0 0 0 0 1 1\n0 0 0 0 1 0 0 0 0 1 1 1 1 1\n0 0 0 1 1 0 1 1 0 1 0 0 1 0\n0 0 0 0 1 0 1 0 1 0 0 1 1 1\n1 1 0 1 0 1 1 1 1 0 0 0 1 0\n0 1 1 1 1 1 0 1 0 1 0 1 1 1\n0 1 0 0 0 0 0 0 0 1 0 0 1 0\n0 1 0 1 1 0 1 0 0 1 0 0 1 0\n0 0 1 0 1 0 0 1 1 0 1 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r050",
+   "family": "prime",
+   "shown": {
+    "n": 506533
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 506533 a prime number?"
+  },
+  {
+   "id": "r051",
+   "family": "hidden",
+   "shown": {
+    "k": 1013
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 1013 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r052",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      0,
+      1,
+      3,
+      6,
+      12
+     ],
+     [
+      2,
+      4,
+      10,
+      11,
+      12
+     ],
+     [
+      2,
+      4,
+      5,
+      10,
+      11
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      8
+     ],
+     [
+      3,
+      4,
+      6,
+      9,
+      13
+     ],
+     [
+      2,
+      3,
+      6,
+      8,
+      12
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 0 1 0 0 1 1 0 1 0 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 1, 3, 6, 12\ncheck 1: bits 2, 4, 10, 11, 12\ncheck 2: bits 2, 4, 5, 10, 11\ncheck 3: bits 0, 1, 2, 3, 8\ncheck 4: bits 3, 4, 6, 9, 13\ncheck 5: bits 2, 3, 6, 8, 12\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r053",
+   "family": "prime",
+   "shown": {
+    "n": 75300077
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 75300077 a prime number?"
+  },
+  {
+   "id": "r054",
+   "family": "prime",
+   "shown": {
+    "n": 11591663
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 11591663 a prime number?"
+  },
+  {
+   "id": "r055",
+   "family": "prime",
+   "shown": {
+    "n": 243809
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 243809 a prime number?"
+  },
+  {
+   "id": "r056",
+   "family": "prime",
+   "shown": {
+    "n": 3275318017
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 3275318017 a prime number?"
+  },
+  {
+   "id": "r057",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 1 1 0 1 1\n0 0 0 1 1 1\n0 1 1 0 1 1\n0 1 0 0 0 0\n0 1 1 1 0 1\n1 0 1 1 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r058",
+   "family": "prime",
+   "shown": {
+    "n": 19684202827787
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 19684202827787 a prime number?"
+  },
+  {
+   "id": "r059",
+   "family": "prime",
+   "shown": {
+    "n": 39460364492917
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 39460364492917 a prime number?"
+  },
+  {
+   "id": "r060",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 0 1 1 0 1\n0 1 1 0 0 0\n1 0 1 0 0 1\n1 1 1 0 0 0\n1 0 0 0 1 1\n0 1 0 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r061",
+   "family": "prime",
+   "shown": {
+    "n": 3514280743
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 3514280743 a prime number?"
+  },
+  {
+   "id": "r062",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      3,
+      6,
+      8,
+      10,
+      11
+     ],
+     [
+      0,
+      1,
+      3,
+      7,
+      12
+     ],
+     [
+      0,
+      1,
+      5,
+      7,
+      8
+     ],
+     [
+      0,
+      1,
+      3,
+      7,
+      9
+     ],
+     [
+      2,
+      5,
+      6,
+      8,
+      10
+     ],
+     [
+      1,
+      3,
+      5,
+      6,
+      9
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 1 1 1 0 0 1 1 0 1 0 0 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 3, 6, 8, 10, 11\ncheck 1: bits 0, 1, 3, 7, 12\ncheck 2: bits 0, 1, 5, 7, 8\ncheck 3: bits 0, 1, 3, 7, 9\ncheck 4: bits 2, 5, 6, 8, 10\ncheck 5: bits 1, 3, 5, 6, 9\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r063",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n1 1 1 0 0 0\n1 0 1 1 0 1\n1 0 0 0 1 0\n0 0 0 0 1 1\n1 0 1 1 0 0\n1 0 0 1 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r064",
+   "family": "prime",
+   "shown": {
+    "n": 6543351973
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 6543351973 a prime number?"
+  },
+  {
+   "id": "r065",
+   "family": "hidden",
+   "shown": {
+    "k": 8078
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 8078 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r066",
+   "family": "prime",
+   "shown": {
+    "n": 35868513423793
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 35868513423793 a prime number?"
+  },
+  {
+   "id": "r067",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 1 0 1 0 0 1 1 0\n0 1 1 1 0 0 0 1 0 1\n0 0 0 1 0 0 1 1 0 1\n0 1 0 0 1 0 0 1 0 0\n1 1 0 1 1 1 1 0 0 0\n1 0 1 0 1 0 0 0 0 1\n1 1 1 1 0 0 1 0 0 0\n0 1 0 1 0 1 0 1 1 1\n1 0 1 1 1 1 1 1 1 0\n0 0 0 0 0 1 1 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r068",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 1 1 0 1 0 0 0 0 1 0 0 1 1\n0 0 1 1 1 1 0 0 1 0 1 1 1 1\n0 1 1 1 1 1 0 0 0 1 0 1 1 0\n0 0 1 0 1 1 0 0 1 0 0 1 1 0\n1 1 1 1 1 0 0 0 0 1 1 0 0 1\n0 0 1 1 0 0 0 1 1 0 0 0 0 1\n0 0 0 1 0 0 1 1 1 0 0 1 1 0\n0 0 0 0 1 0 0 1 1 1 0 1 1 1\n0 1 0 0 1 0 0 1 0 1 1 0 0 1\n1 0 1 1 0 1 1 0 1 1 0 1 0 1\n1 1 1 0 0 0 1 1 0 0 1 1 0 1\n0 1 1 0 0 0 0 0 0 0 0 0 0 1\n0 0 0 1 0 1 1 1 1 0 0 1 0 0\n0 1 0 0 1 0 1 0 0 1 0 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r069",
+   "family": "prime",
+   "shown": {
+    "n": 862717
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 862717 a prime number?"
+  },
+  {
+   "id": "r070",
+   "family": "prime",
+   "shown": {
+    "n": 2370398161
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 2370398161 a prime number?"
+  },
+  {
+   "id": "r071",
+   "family": "prime",
+   "shown": {
+    "n": 32494838842457
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 32494838842457 a prime number?"
+  },
+  {
+   "id": "r072",
+   "family": "prime",
+   "shown": {
+    "n": 25473193
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 25473193 a prime number?"
+  },
+  {
+   "id": "r073",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "checks": [
+     [
+      0,
+      1,
+      6,
+      7,
+      13
+     ],
+     [
+      1,
+      3,
+      9,
+      12,
+      13
+     ],
+     [
+      3,
+      4,
+      8,
+      12,
+      13
+     ],
+     [
+      5,
+      6,
+      8,
+      10,
+      12
+     ],
+     [
+      1,
+      3,
+      8,
+      9,
+      10
+     ],
+     [
+      5,
+      8,
+      9,
+      11,
+      12
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 1 1 0 0 1 1 1 1 0 0 1 1 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 1, 6, 7, 13\ncheck 1: bits 1, 3, 9, 12, 13\ncheck 2: bits 3, 4, 8, 12, 13\ncheck 3: bits 5, 6, 8, 10, 12\ncheck 4: bits 1, 3, 8, 9, 10\ncheck 5: bits 5, 8, 9, 11, 12\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r074",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 1 0 1 0 1\n1 1 0 0 0 0\n0 0 0 1 0 1\n0 1 0 0 0 0\n1 1 0 0 1 1\n0 1 0 1 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r075",
+   "family": "prime",
+   "shown": {
+    "n": 950813
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 950813 a prime number?"
+  },
+  {
+   "id": "r076",
+   "family": "prime",
+   "shown": {
+    "n": 27103261
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 27103261 a prime number?"
+  },
+  {
+   "id": "r077",
+   "family": "prime",
+   "shown": {
+    "n": 56602834384667
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 56602834384667 a prime number?"
+  },
+  {
+   "id": "r078",
+   "family": "prime",
+   "shown": {
+    "n": 48354311
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 48354311 a prime number?"
+  },
+  {
+   "id": "r079",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      0,
+      2,
+      6,
+      11,
+      12
+     ],
+     [
+      0,
+      3,
+      6,
+      8,
+      13
+     ],
+     [
+      3,
+      9,
+      10,
+      12,
+      13
+     ],
+     [
+      3,
+      5,
+      8,
+      9,
+      10
+     ],
+     [
+      1,
+      2,
+      7,
+      10,
+      13
+     ],
+     [
+      0,
+      3,
+      6,
+      8,
+      13
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 1 0 0 1 1 1 1 0 0 1 1 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 2, 6, 11, 12\ncheck 1: bits 0, 3, 6, 8, 13\ncheck 2: bits 3, 9, 10, 12, 13\ncheck 3: bits 3, 5, 8, 9, 10\ncheck 4: bits 1, 2, 7, 10, 13\ncheck 5: bits 0, 3, 6, 8, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r080",
+   "family": "prime",
+   "shown": {
+    "n": 5994913159
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 5994913159 a prime number?"
+  },
+  {
+   "id": "r081",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "checks": [
+     [
+      0,
+      3,
+      6,
+      11,
+      12
+     ],
+     [
+      0,
+      1,
+      9,
+      12,
+      13
+     ],
+     [
+      0,
+      4,
+      5,
+      6,
+      11
+     ],
+     [
+      3,
+      5,
+      6,
+      8,
+      13
+     ],
+     [
+      3,
+      6,
+      8,
+      11,
+      12
+     ],
+     [
+      4,
+      7,
+      8,
+      9,
+      11
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 1 0 1 0 1 1 1 1 0 0 1 1 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 3, 6, 11, 12\ncheck 1: bits 0, 1, 9, 12, 13\ncheck 2: bits 0, 4, 5, 6, 11\ncheck 3: bits 3, 5, 6, 8, 13\ncheck 4: bits 3, 6, 8, 11, 12\ncheck 5: bits 4, 7, 8, 9, 11\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r082",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "checks": [
+     [
+      2,
+      5,
+      6,
+      8,
+      13
+     ],
+     [
+      0,
+      2,
+      6,
+      9,
+      11
+     ],
+     [
+      2,
+      8,
+      11,
+      12,
+      13
+     ],
+     [
+      0,
+      4,
+      5,
+      11,
+      12
+     ],
+     [
+      0,
+      1,
+      5,
+      12,
+      13
+     ],
+     [
+      4,
+      6,
+      7,
+      12,
+      13
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 1 1 0 1 1 1 0 1 1 0 0 1 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 2, 5, 6, 8, 13\ncheck 1: bits 0, 2, 6, 9, 11\ncheck 2: bits 2, 8, 11, 12, 13\ncheck 3: bits 0, 4, 5, 11, 12\ncheck 4: bits 0, 1, 5, 12, 13\ncheck 5: bits 4, 6, 7, 12, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r083",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 1 0 0 0 1 0 1 0 1 0 1 0 1\n1 0 1 0 0 1 1 1 0 1 0 1 1 0\n0 0 1 1 0 0 0 1 1 1 1 1 0 0\n0 0 1 0 1 1 0 0 0 1 1 1 1 0\n0 0 0 0 1 0 0 1 1 1 1 0 0 1\n1 0 0 0 0 1 0 0 1 1 1 0 1 1\n0 0 0 0 0 0 1 1 1 0 1 1 1 0\n0 1 0 0 0 1 1 1 0 1 0 0 0 0\n1 0 1 0 1 0 1 0 1 0 1 0 1 0\n0 1 1 0 0 0 1 0 1 0 0 1 0 1\n0 1 0 0 0 1 0 0 1 0 0 1 0 0\n0 0 1 0 0 0 0 0 0 1 1 1 0 0\n1 1 0 0 0 0 0 0 0 0 0 1 0 0\n0 0 1 0 0 1 0 0 0 0 1 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r084",
+   "family": "hidden",
+   "shown": {
+    "k": 4822
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 4822 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r085",
+   "family": "prime",
+   "shown": {
+    "n": 18114839
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 18114839 a prime number?"
+  },
+  {
+   "id": "r086",
+   "family": "hidden",
+   "shown": {
+    "k": 9097
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 9097 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r087",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 0 1 1 0 0 1 0 0 0 1 0 1 0\n0 1 0 1 0 1 0 1 1 0 0 0 0 1\n0 0 1 1 0 0 0 1 1 1 1 1 1 1\n0 1 0 1 1 0 1 1 1 1 0 1 0 0\n1 1 0 0 0 1 0 0 0 1 1 1 0 0\n1 1 0 1 1 0 1 0 1 0 1 0 0 1\n1 1 0 0 0 0 0 0 0 1 1 1 1 0\n1 0 0 0 0 0 1 0 1 1 0 0 0 1\n0 1 0 1 1 0 1 0 1 1 0 1 1 0\n0 0 1 0 0 1 1 0 1 1 1 0 0 0\n1 1 1 0 0 1 1 0 1 0 0 0 0 0\n1 0 0 1 0 0 1 0 1 1 1 0 0 0\n1 0 0 1 1 0 0 0 0 0 0 0 0 0\n1 0 1 0 0 1 0 0 0 1 0 0 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r088",
+   "family": "prime",
+   "shown": {
+    "n": 14940131
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 14940131 a prime number?"
+  },
+  {
+   "id": "r089",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 1 1 0 0 0 1 1 0 0 0 1 0 1\n1 1 1 0 0 0 1 0 1 1 0 0 1 1\n1 1 1 0 0 0 1 1 1 0 0 0 0 0\n1 0 0 1 1 1 1 1 1 0 1 0 1 0\n1 1 0 0 1 1 1 1 1 1 1 1 1 1\n0 1 1 0 1 0 0 0 1 1 1 0 1 0\n0 0 1 0 1 1 0 1 1 1 0 0 1 1\n0 1 0 1 0 0 1 1 0 1 1 1 1 1\n0 1 1 1 1 1 1 0 0 0 1 1 0 1\n1 0 1 0 1 0 1 1 0 0 1 0 0 1\n0 1 0 0 0 1 1 1 1 1 1 0 0 1\n1 1 1 0 1 1 1 0 0 0 1 1 1 1\n1 1 0 0 1 1 0 1 0 0 0 0 1 0\n1 0 0 1 0 0 0 0 1 0 0 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r090",
+   "family": "prime",
+   "shown": {
+    "n": 68582094158623
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 68582094158623 a prime number?"
+  },
+  {
+   "id": "r091",
+   "family": "prime",
+   "shown": {
+    "n": 49280779
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 49280779 a prime number?"
+  },
+  {
+   "id": "r092",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 0 1 0 0 1 0 0 0 1\n0 0 0 0 1 0 0 1 0 1\n0 1 1 0 0 1 1 1 1 1\n1 1 0 1 1 1 0 0 0 1\n0 0 1 0 0 1 1 0 0 1\n0 0 1 1 0 0 1 1 1 1\n1 1 1 0 1 1 0 0 0 0\n0 1 1 1 0 1 1 0 0 1\n1 1 1 1 1 0 1 0 1 1\n0 0 1 0 0 1 0 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r093",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      5,
+      6,
+      7,
+      8,
+      10
+     ],
+     [
+      0,
+      2,
+      3,
+      4,
+      9
+     ],
+     [
+      0,
+      1,
+      2,
+      4,
+      13
+     ],
+     [
+      3,
+      4,
+      7,
+      10,
+      11
+     ],
+     [
+      1,
+      3,
+      6,
+      7,
+      9
+     ],
+     [
+      0,
+      1,
+      2,
+      11,
+      13
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 0 1 0 1 1 1 1 1 0 0 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 5, 6, 7, 8, 10\ncheck 1: bits 0, 2, 3, 4, 9\ncheck 2: bits 0, 1, 2, 4, 13\ncheck 3: bits 3, 4, 7, 10, 11\ncheck 4: bits 1, 3, 6, 7, 9\ncheck 5: bits 0, 1, 2, 11, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r094",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n1 0 1 0 1 0\n1 0 0 0 1 1\n0 1 0 0 1 0\n1 0 1 1 1 0\n0 0 0 1 0 1\n0 1 0 1 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r095",
+   "family": "hidden",
+   "shown": {
+    "k": 6090
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 6090 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r096",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 0 1 1 1 1 1 1 1 0 0 1 0 1\n1 1 0 0 1 1 1 1 1 0 0 0 1 0\n0 0 0 0 1 0 0 0 1 1 1 1 0 1\n1 0 1 1 1 1 1 0 1 1 0 0 0 1\n0 0 0 1 0 0 1 0 0 1 1 1 1 0\n1 1 0 1 1 0 0 1 1 0 0 0 1 1\n1 0 1 1 1 1 0 1 0 1 1 0 0 1\n0 1 0 1 0 1 0 0 0 1 0 1 1 0\n1 1 1 1 1 0 0 0 0 0 0 1 0 1\n0 0 0 0 0 0 0 1 1 1 0 0 0 1\n1 1 0 1 1 0 0 0 1 0 1 1 0 1\n1 1 0 0 1 1 0 1 0 1 0 0 1 1\n0 0 1 1 1 1 1 0 1 1 1 1 1 1\n1 0 0 0 0 1 0 1 1 1 1 0 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r097",
+   "family": "prime",
+   "shown": {
+    "n": 4098682697
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 4098682697 a prime number?"
+  },
+  {
+   "id": "r098",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 0 1 0 0 1 1 0 0 1 1 0 0 0\n1 0 1 1 0 1 0 0 0 1 0 1 0 0\n1 1 1 1 1 1 1 1 1 0 0 0 0 0\n1 0 1 1 0 1 0 0 0 1 0 1 0 1\n1 0 0 1 1 1 0 0 1 0 0 1 0 0\n1 1 0 1 1 1 1 1 1 1 1 0 0 1\n1 0 1 1 0 1 0 1 0 1 0 0 0 0\n0 0 0 0 1 1 1 0 1 0 1 0 1 1\n1 1 1 1 1 1 0 1 0 0 0 0 0 0\n1 1 0 1 1 1 1 1 0 0 0 1 0 0\n1 1 1 1 1 1 0 1 1 1 1 0 1 1\n1 1 1 1 1 1 1 0 0 0 1 1 1 0\n0 0 1 1 1 1 1 1 1 0 1 0 1 1\n0 1 1 0 1 1 0 1 0 1 0 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r099",
+   "family": "prime",
+   "shown": {
+    "n": 37423487
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 37423487 a prime number?"
+  },
+  {
+   "id": "r100",
+   "family": "prime",
+   "shown": {
+    "n": 4542876001
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 4542876001 a prime number?"
+  },
+  {
+   "id": "r101",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 1 0 1 0 0 0 1 1 0 1 0 0 1\n0 1 1 1 1 1 0 0 1 0 0 1 1 1\n0 0 0 1 1 1 0 1 0 1 1 1 1 0\n0 1 1 1 0 0 1 1 0 1 1 1 0 1\n1 0 1 0 0 1 0 0 0 1 0 1 1 0\n1 0 1 0 1 1 0 1 1 1 0 1 1 1\n1 1 1 0 0 0 1 0 1 1 1 1 1 1\n0 1 1 1 0 1 1 1 1 1 0 0 0 0\n1 0 0 0 0 1 0 1 1 1 0 1 0 1\n1 1 0 1 1 0 0 0 1 1 0 0 0 0\n1 0 1 0 0 0 1 1 0 0 1 1 0 0\n0 1 0 0 0 1 1 1 0 0 0 1 0 1\n1 1 1 1 1 0 1 0 0 0 1 0 1 1\n1 1 1 1 1 0 0 1 0 1 0 1 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r102",
+   "family": "prime",
+   "shown": {
+    "n": 3399803339
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 3399803339 a prime number?"
+  },
+  {
+   "id": "r103",
+   "family": "prime",
+   "shown": {
+    "n": 76290708967301
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 76290708967301 a prime number?"
+  },
+  {
+   "id": "r104",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 0 0 0 0 1 0 1 0 1\n1 1 1 1 1 0 1 1 0 0\n0 1 1 1 1 0 1 0 1 1\n1 1 1 1 1 1 1 0 1 0\n0 0 0 0 1 1 1 0 0 0\n1 0 0 1 0 0 1 1 1 0\n0 1 0 1 1 1 0 1 0 0\n1 0 1 1 0 0 1 0 1 0\n1 1 1 0 1 0 0 0 1 1\n1 0 1 0 0 0 1 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r105",
+   "family": "hidden",
+   "shown": {
+    "k": 4941
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 4941 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r106",
+   "family": "prime",
+   "shown": {
+    "n": 50610143489687
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 50610143489687 a prime number?"
+  },
+  {
+   "id": "r107",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n1 1 0 0 1 0\n1 1 1 1 0 0\n1 1 0 1 0 0\n1 1 0 0 0 1\n1 1 1 1 1 1\n0 1 0 1 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r108",
+   "family": "prime",
+   "shown": {
+    "n": 65294444435243
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 65294444435243 a prime number?"
+  },
+  {
+   "id": "r109",
+   "family": "prime",
+   "shown": {
+    "n": 96760876955693
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 96760876955693 a prime number?"
+  },
+  {
+   "id": "r110",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      2,
+      3,
+      5,
+      7,
+      13
+     ],
+     [
+      1,
+      2,
+      5,
+      7,
+      9
+     ],
+     [
+      2,
+      4,
+      6,
+      7,
+      12
+     ],
+     [
+      3,
+      5,
+      9,
+      10,
+      13
+     ],
+     [
+      0,
+      3,
+      5,
+      12,
+      13
+     ],
+     [
+      3,
+      6,
+      8,
+      11,
+      12
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 1 1 1 1 1 1 1 1 1 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 2, 3, 5, 7, 13\ncheck 1: bits 1, 2, 5, 7, 9\ncheck 2: bits 2, 4, 6, 7, 12\ncheck 3: bits 3, 5, 9, 10, 13\ncheck 4: bits 0, 3, 5, 12, 13\ncheck 5: bits 3, 6, 8, 11, 12\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r111",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 0 0 0 0 1 1 1 1 0\n1 0 1 1 0 1 0 1 1 1\n1 1 1 0 1 1 0 0 0 0\n0 0 0 0 0 0 1 1 1 0\n0 1 1 1 0 1 0 1 0 0\n1 0 0 0 1 0 0 1 1 0\n0 0 1 0 1 0 0 1 1 0\n0 1 0 0 1 0 0 0 1 1\n0 0 1 0 1 1 1 1 0 0\n0 0 0 0 1 0 0 0 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r112",
+   "family": "prime",
+   "shown": {
+    "n": 824519
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 824519 a prime number?"
+  },
+  {
+   "id": "r113",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 1 0 0 1 0 1 1 0 0 1 1 0 0\n1 0 0 0 0 1 0 1 1 1 1 1 1 1\n0 1 0 0 1 1 1 1 0 0 1 1 0 1\n1 1 0 1 0 0 0 1 0 0 0 0 1 1\n1 1 1 1 1 0 0 1 1 1 0 0 1 0\n1 0 1 0 0 1 1 1 0 0 0 0 0 0\n0 0 1 1 0 0 0 0 0 0 1 0 1 1\n1 0 1 1 1 0 0 0 1 1 1 1 0 1\n0 0 1 1 0 0 1 0 0 0 1 1 1 0\n0 0 0 0 1 0 0 1 0 1 1 1 1 1\n1 0 1 1 0 1 1 0 0 1 1 0 1 0\n0 0 1 0 1 0 1 0 0 1 0 1 1 0\n1 1 0 0 0 0 0 1 0 1 1 1 0 0\n1 0 0 1 0 0 0 1 0 0 1 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r114",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      0,
+      3,
+      6,
+      7,
+      9
+     ],
+     [
+      2,
+      4,
+      5,
+      7,
+      12
+     ],
+     [
+      0,
+      2,
+      6,
+      7,
+      9
+     ],
+     [
+      0,
+      3,
+      4,
+      7,
+      13
+     ],
+     [
+      0,
+      4,
+      6,
+      7,
+      8
+     ],
+     [
+      3,
+      9,
+      10,
+      11,
+      12
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 0 1 0 1 0 1 1 0 1 0 1 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 3, 6, 7, 9\ncheck 1: bits 2, 4, 5, 7, 12\ncheck 2: bits 0, 2, 6, 7, 9\ncheck 3: bits 0, 3, 4, 7, 13\ncheck 4: bits 0, 4, 6, 7, 8\ncheck 5: bits 3, 9, 10, 11, 12\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r115",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      2,
+      3,
+      5,
+      6,
+      11
+     ],
+     [
+      1,
+      2,
+      5,
+      7,
+      8
+     ],
+     [
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     [
+      0,
+      1,
+      8,
+      11,
+      12
+     ],
+     [
+      0,
+      2,
+      6,
+      7,
+      10
+     ],
+     [
+      2,
+      3,
+      4,
+      6,
+      9
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 0 1 0 1 0 1 0 1 1 0 0 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 2, 3, 5, 6, 11\ncheck 1: bits 1, 2, 5, 7, 8\ncheck 2: bits 3, 4, 5, 7, 8\ncheck 3: bits 0, 1, 8, 11, 12\ncheck 4: bits 0, 2, 6, 7, 10\ncheck 5: bits 2, 3, 4, 6, 9\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r116",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 0 1 0 1 1 0 0 0 0\n0 1 0 0 1 1 0 1 1 0\n0 1 0 1 0 1 1 1 1 0\n0 0 0 1 1 0 0 0 1 1\n0 0 0 0 1 1 1 0 0 1\n0 0 1 0 0 0 0 0 1 1\n1 0 1 0 0 0 1 0 1 0\n1 1 0 1 0 1 1 1 0 1\n0 1 0 0 1 0 0 1 0 0\n1 1 0 0 0 0 0 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r117",
+   "family": "prime",
+   "shown": {
+    "n": 16715681
+   },
+   "truth": false,
+   "size": 8,
+   "prompt": "Is 16715681 a prime number?"
+  },
+  {
+   "id": "r118",
+   "family": "prime",
+   "shown": {
+    "n": 27537613
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 27537613 a prime number?"
+  },
+  {
+   "id": "r119",
+   "family": "hidden",
+   "shown": {
+    "k": 9160
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 9160 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r120",
+   "family": "prime",
+   "shown": {
+    "n": 1881883217
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 1881883217 a prime number?"
+  },
+  {
+   "id": "r121",
+   "family": "hidden",
+   "shown": {
+    "k": 4650
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 4650 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r122",
+   "family": "prime",
+   "shown": {
+    "n": 36205484549219
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 36205484549219 a prime number?"
+  },
+  {
+   "id": "r123",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 1 1 1 1 0 1 1 0 1 0 1 1 1\n1 0 0 0 1 0 1 0 0 0 1 0 0 0\n0 0 0 0 0 0 0 1 0 1 0 1 1 1\n1 0 0 0 1 1 0 0 1 1 1 0 0 1\n1 1 1 1 0 1 0 1 0 1 0 0 1 0\n1 0 0 1 1 0 1 0 0 0 1 1 0 0\n1 0 1 1 1 0 0 1 1 0 0 1 1 0\n1 0 0 1 1 0 0 0 1 1 0 1 1 1\n1 0 1 1 0 1 0 0 1 1 0 1 1 0\n0 0 0 1 1 0 1 0 0 0 1 1 0 0\n0 0 0 0 0 1 0 1 0 0 0 0 0 1\n0 0 1 1 1 0 0 0 0 0 0 0 0 1\n1 0 1 1 1 1 1 1 0 0 1 1 1 1\n1 0 1 0 1 1 1 0 1 0 1 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r124",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 0 0 0 0 0 0 1 1 1\n1 1 1 1 0 0 1 1 0 1\n0 0 1 1 1 1 1 0 1 1\n0 1 0 0 0 0 1 0 0 0\n0 1 1 0 0 0 1 0 1 1\n1 0 0 1 0 1 0 0 0 1\n0 0 1 0 0 0 0 0 1 1\n1 0 0 1 1 1 0 1 1 0\n1 1 0 1 0 1 0 0 0 0\n0 0 1 1 1 1 1 0 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r125",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 1 0 0 0 1\n0 0 1 0 1 0\n1 1 0 1 1 1\n1 0 1 1 1 1\n0 0 1 0 1 0\n1 0 0 1 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r126",
+   "family": "prime",
+   "shown": {
+    "n": 3286136207
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 3286136207 a prime number?"
+  },
+  {
+   "id": "r127",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 1 0 1 0 1 0 0 1\n0 0 0 0 0 0 0 1 0 1\n1 1 0 1 0 0 1 0 0 0\n1 0 0 1 1 1 0 0 1 1\n0 1 1 1 1 1 1 0 1 1\n1 0 1 0 1 1 0 0 1 0\n1 0 0 0 1 1 0 0 1 0\n1 0 1 0 0 0 1 0 1 1\n1 1 1 1 1 0 0 0 0 0\n1 1 1 0 0 1 0 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r128",
+   "family": "prime",
+   "shown": {
+    "n": 6094324721
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 6094324721 a prime number?"
+  },
+  {
+   "id": "r129",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n1 1 1 1 0 1\n1 1 0 0 0 1\n1 0 0 1 0 1\n0 1 0 1 1 1\n1 0 0 0 0 1\n1 1 1 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r130",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 0 0 0 1 0 0 1 0 1 1 0 1 1\n0 0 0 1 0 1 1 0 0 0 0 1 1 0\n0 1 1 1 0 1 0 1 0 0 1 1 0 1\n1 1 0 0 0 1 0 1 1 0 0 1 1 1\n1 0 1 0 0 0 1 0 1 0 0 0 1 0\n0 1 0 0 0 1 0 0 0 0 1 0 0 0\n1 1 1 1 1 0 0 0 1 0 0 1 0 1\n0 0 1 1 0 0 1 0 1 1 0 0 1 1\n0 1 1 1 1 0 1 1 0 0 0 0 0 1\n0 1 0 0 1 1 1 1 0 0 0 0 1 1\n1 1 0 0 1 0 0 1 1 0 0 1 1 1\n1 1 1 1 0 1 1 0 1 0 0 0 0 1\n0 1 1 1 0 0 1 1 0 1 0 1 1 1\n0 0 0 1 0 0 0 0 0 0 0 1 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r131",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 0 1 0 0 0\n1 0 1 0 1 1\n1 0 1 0 0 1\n1 0 0 0 1 1\n1 0 0 0 1 1\n1 0 0 0 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r132",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 1 0 1 1 0 0 0 1\n1 0 1 0 0 1 1 0 0 1\n0 0 1 0 0 0 0 0 1 1\n1 0 0 1 1 0 1 1 0 0\n0 0 0 1 0 1 0 1 1 1\n1 0 1 1 0 0 0 1 1 1\n0 1 0 0 1 1 0 0 0 0\n1 0 0 0 0 0 1 0 0 1\n0 1 1 1 0 0 0 0 1 0\n0 1 1 1 1 0 0 0 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r133",
+   "family": "prime",
+   "shown": {
+    "n": 147107
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 147107 a prime number?"
+  },
+  {
+   "id": "r134",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 0 1 0 0 1 1 1 0\n0 0 0 0 0 1 0 1 0 0\n1 1 0 1 0 0 0 1 1 0\n0 1 0 1 0 0 1 0 0 0\n1 1 1 0 1 1 1 0 1 0\n1 1 1 0 0 0 0 1 1 0\n0 1 1 1 0 0 0 0 0 1\n0 0 1 1 0 1 1 1 1 1\n0 1 1 1 0 0 0 1 1 1\n1 1 1 0 1 1 1 1 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r135",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 1 0 1 1 1\n0 0 0 1 1 0\n1 0 0 0 1 0\n1 0 0 0 1 1\n1 0 1 1 1 1\n0 1 0 0 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r136",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 0 0 1 1 0 0 1 1 1 1 0 0 0\n0 0 1 1 1 1 0 1 1 1 1 1 0 0\n1 0 0 0 1 1 0 1 1 0 0 1 1 0\n0 0 1 0 0 0 1 0 0 1 1 0 0 0\n0 1 1 0 1 0 1 0 1 0 0 0 1 1\n0 1 1 0 1 0 1 0 1 1 0 0 0 0\n1 0 0 1 1 1 1 0 1 0 0 1 1 0\n0 1 1 0 1 1 1 0 0 0 1 1 1 1\n0 0 1 0 1 1 0 1 1 1 1 1 1 1\n0 0 1 1 0 1 1 0 0 0 0 0 0 1\n1 1 0 1 0 0 0 0 0 1 1 0 1 1\n1 0 1 1 1 0 1 1 1 1 0 0 0 0\n1 0 1 0 1 0 0 0 0 0 0 1 0 1\n1 0 0 1 0 1 0 1 1 1 0 1 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r137",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      1,
+      4,
+      6,
+      9,
+      11
+     ],
+     [
+      4,
+      6,
+      8,
+      12,
+      13
+     ],
+     [
+      3,
+      5,
+      9,
+      10,
+      12
+     ],
+     [
+      4,
+      5,
+      7,
+      11,
+      13
+     ],
+     [
+      6,
+      7,
+      10,
+      11,
+      13
+     ],
+     [
+      1,
+      8,
+      10,
+      12,
+      13
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 1 0 1 0 1 1 0 1 1 0 0 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 1, 4, 6, 9, 11\ncheck 1: bits 4, 6, 8, 12, 13\ncheck 2: bits 3, 5, 9, 10, 12\ncheck 3: bits 4, 5, 7, 11, 13\ncheck 4: bits 6, 7, 10, 11, 13\ncheck 5: bits 1, 8, 10, 12, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r138",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 1 1 0 1 0 0 1 0 0 0 1 1 0\n0 0 1 1 1 0 0 0 0 1 1 1 1 0\n0 0 0 0 0 0 1 1 0 1 1 1 1 1\n1 0 1 0 0 0 1 0 1 0 0 0 0 0\n0 1 0 0 1 0 1 0 0 0 1 1 1 0\n1 1 0 0 0 0 0 1 0 0 0 1 1 1\n0 1 1 0 0 1 1 1 0 0 1 1 1 0\n1 0 0 0 0 0 0 1 1 1 0 1 1 1\n1 1 0 0 1 1 1 1 1 1 1 1 0 0\n0 0 0 1 0 0 1 0 0 1 1 1 1 1\n1 0 0 1 1 1 1 0 1 1 0 1 1 0\n1 1 1 0 0 1 0 0 1 0 0 1 0 0\n0 0 1 0 0 0 0 0 0 0 0 1 0 1\n1 1 0 0 1 1 0 1 1 1 0 1 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r139",
+   "family": "hidden",
+   "shown": {
+    "k": 9880
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 9880 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r140",
+   "family": "prime",
+   "shown": {
+    "n": 69174779364583
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Is 69174779364583 a prime number?"
+  },
+  {
+   "id": "r141",
+   "family": "prime",
+   "shown": {
+    "n": 5177659027
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 5177659027 a prime number?"
+  },
+  {
+   "id": "r142",
+   "family": "prime",
+   "shown": {
+    "n": 8350715357
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Is 8350715357 a prime number?"
+  },
+  {
+   "id": "r143",
+   "family": "prime",
+   "shown": {
+    "n": 186521
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 186521 a prime number?"
+  },
+  {
+   "id": "r144",
+   "family": "prime",
+   "shown": {
+    "n": 34175276500087
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 34175276500087 a prime number?"
+  },
+  {
+   "id": "r145",
+   "family": "prime",
+   "shown": {
+    "n": 77698017035477
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 77698017035477 a prime number?"
+  },
+  {
+   "id": "r146",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 0 1 1 1 0\n0 0 0 0 0 0\n0 1 1 1 0 1\n0 1 1 1 0 1\n0 1 1 0 0 1\n1 0 1 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r147",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 0 1 0 1 0 0 1 1\n1 0 1 1 0 1 1 1 1 0\n1 1 0 0 1 1 0 0 1 1\n1 0 1 1 1 1 0 1 0 1\n1 0 1 1 1 1 0 0 1 0\n1 1 1 1 0 0 1 1 1 1\n1 1 1 0 0 1 1 0 1 0\n0 0 0 0 0 0 1 0 1 0\n0 0 1 1 0 1 1 0 0 1\n1 1 1 1 0 1 0 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r148",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      1,
+      4,
+      6,
+      9,
+      10
+     ],
+     [
+      1,
+      4,
+      5,
+      11,
+      13
+     ],
+     [
+      0,
+      1,
+      5,
+      9,
+      13
+     ],
+     [
+      2,
+      4,
+      5,
+      10,
+      12
+     ],
+     [
+      0,
+      2,
+      3,
+      12,
+      13
+     ],
+     [
+      3,
+      6,
+      7,
+      8,
+      11
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 0 0 0 0 1 0 1 1 1 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 1, 4, 6, 9, 10\ncheck 1: bits 1, 4, 5, 11, 13\ncheck 2: bits 0, 1, 5, 9, 13\ncheck 3: bits 2, 4, 5, 10, 12\ncheck 4: bits 0, 2, 3, 12, 13\ncheck 5: bits 3, 6, 7, 8, 11\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r149",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "checks": [
+     [
+      0,
+      4,
+      6,
+      7,
+      11
+     ],
+     [
+      0,
+      1,
+      4,
+      6,
+      10
+     ],
+     [
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     [
+      4,
+      6,
+      9,
+      11,
+      13
+     ],
+     [
+      1,
+      4,
+      10,
+      12,
+      13
+     ],
+     [
+      0,
+      1,
+      5,
+      6,
+      12
+     ]
+    ]
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 1 0 1 0 1 1 0 0 1 1 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 4, 6, 7, 11\ncheck 1: bits 0, 1, 4, 6, 10\ncheck 2: bits 1, 2, 4, 5, 6\ncheck 3: bits 4, 6, 9, 11, 13\ncheck 4: bits 1, 4, 10, 12, 13\ncheck 5: bits 0, 1, 5, 6, 12\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r150",
+   "family": "prime",
+   "shown": {
+    "n": 68535647
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 68535647 a prime number?"
+  },
+  {
+   "id": "r151",
+   "family": "prime",
+   "shown": {
+    "n": 13797919
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 13797919 a prime number?"
+  },
+  {
+   "id": "r152",
+   "family": "prime",
+   "shown": {
+    "n": 1291413749
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 1291413749 a prime number?"
+  },
+  {
+   "id": "r153",
+   "family": "prime",
+   "shown": {
+    "n": 75851497
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 75851497 a prime number?"
+  },
+  {
+   "id": "r154",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 0 0 0 0 0 1 0 1 1\n1 1 1 0 1 1 0 1 0 0\n1 0 1 0 1 0 1 1 1 0\n0 1 0 0 0 1 0 0 1 0\n0 0 1 0 0 0 1 0 1 1\n1 1 0 0 0 1 0 1 1 0\n1 0 1 0 0 1 1 0 0 1\n0 0 0 0 0 1 0 0 0 0\n1 1 1 0 0 1 1 0 0 0\n0 1 1 0 1 1 0 1 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r155",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 0 1 1 0 0 1 0 0 1 0 1 0 1\n0 0 1 1 1 1 0 1 0 0 0 0 1 1\n0 1 1 1 0 0 0 1 1 0 1 0 1 0\n1 1 0 0 0 0 0 0 0 1 1 1 1 0\n1 1 0 0 0 0 1 1 0 1 0 0 0 1\n1 0 1 1 0 0 1 0 0 1 1 0 1 0\n0 1 1 0 0 0 0 1 0 0 0 0 0 1\n0 0 1 0 0 1 1 1 1 1 1 1 0 1\n1 0 1 1 0 0 1 1 0 1 0 1 0 0\n1 0 0 1 0 0 0 0 1 1 0 1 0 0\n1 0 1 0 1 1 1 1 0 1 1 1 1 1\n0 1 1 0 0 1 0 0 0 1 1 0 1 1\n0 1 0 0 1 1 1 1 0 1 0 1 1 0\n0 1 0 0 1 1 0 1 0 0 1 0 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r156",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n0 1 1 0 1 1\n0 1 1 0 1 0\n1 0 0 1 0 1\n1 0 1 1 0 1\n1 1 1 0 1 1\n1 0 0 1 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r157",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n1 1 0 0 1 1\n0 1 0 1 0 1\n0 0 1 1 0 0\n0 0 1 1 1 1\n1 1 1 0 0 0\n1 0 0 0 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r158",
+   "family": "prime",
+   "shown": {
+    "n": 107599
+   },
+   "truth": true,
+   "size": 6,
+   "prompt": "Is 107599 a prime number?"
+  },
+  {
+   "id": "r159",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n0 0 0 0 0 0 0 1 1 1 1 0 0 0\n1 0 0 1 1 1 0 1 0 1 0 0 1 1\n0 0 0 0 0 1 1 1 0 0 0 1 1 1\n0 1 1 1 1 0 0 0 1 1 0 0 0 1\n0 1 1 1 0 1 0 0 1 0 1 0 1 0\n0 0 0 0 0 0 0 1 0 1 1 0 1 0\n1 1 0 0 1 0 1 0 1 0 1 1 0 0\n0 0 0 1 0 1 1 1 1 0 0 1 0 1\n0 1 0 1 0 0 1 0 0 0 0 0 1 1\n1 1 0 1 1 1 1 0 1 0 0 1 0 0\n1 1 0 1 0 0 1 0 0 0 1 0 0 1\n1 0 0 1 1 0 1 0 1 0 1 0 0 0\n0 1 1 1 0 0 0 0 0 0 0 0 0 1\n0 0 1 1 1 0 0 1 1 1 0 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r160",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 0 1 0 1 1 1 0 0 0\n1 1 0 1 0 1 1 1 0 0\n0 0 0 0 1 1 0 0 1 0\n1 1 0 0 0 0 0 1 0 1\n0 0 1 0 0 0 1 0 0 1\n0 0 1 1 1 1 1 0 0 0\n1 1 0 1 0 0 1 0 1 1\n0 0 1 0 1 0 0 0 0 0\n0 1 0 1 1 0 1 1 1 1\n0 1 1 1 0 0 0 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r161",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 1 1 1 0 0 1 0 0 1 0 1 0 1\n1 1 0 0 0 0 0 0 0 1 1 0 1 0\n0 1 0 1 1 1 0 0 0 0 0 0 0 1\n1 1 0 0 0 1 0 0 1 0 0 1 0 0\n0 0 0 0 1 0 1 0 0 0 0 0 1 0\n1 0 0 1 1 1 0 0 0 0 0 1 1 1\n0 0 0 1 0 1 0 0 1 1 0 1 1 1\n1 1 0 0 1 1 0 1 0 1 0 0 1 0\n0 1 1 1 0 1 1 0 1 0 0 1 1 1\n1 0 0 0 1 1 0 0 0 1 0 1 1 0\n1 0 1 0 1 1 1 0 0 1 1 0 1 1\n0 1 1 1 1 1 0 0 0 0 1 1 1 1\n0 1 1 1 1 0 0 1 1 1 1 1 1 1\n0 0 0 1 0 1 0 0 1 1 1 1 0 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r162",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 0 1 0 1 0 0 1 0 1\n0 1 0 0 1 1 1 1 1 1\n1 0 0 1 0 1 0 0 0 1\n0 0 1 1 1 0 1 1 1 1\n1 0 0 1 1 1 1 0 1 1\n1 0 1 1 1 0 1 0 0 1\n1 1 0 0 0 0 0 0 1 1\n1 1 0 0 1 0 1 0 1 0\n1 1 1 1 1 1 0 0 1 1\n0 0 1 0 1 0 1 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r163",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      0,
+      1,
+      3,
+      9,
+      13
+     ],
+     [
+      0,
+      3,
+      9,
+      10,
+      11
+     ],
+     [
+      1,
+      2,
+      7,
+      11,
+      12
+     ],
+     [
+      7,
+      8,
+      9,
+      12,
+      13
+     ],
+     [
+      3,
+      4,
+      6,
+      8,
+      11
+     ],
+     [
+      6,
+      7,
+      11,
+      12,
+      13
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 1 1 0 0 0 0 0 1 0 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 1, 3, 9, 13\ncheck 1: bits 0, 3, 9, 10, 11\ncheck 2: bits 1, 2, 7, 11, 12\ncheck 3: bits 7, 8, 9, 12, 13\ncheck 4: bits 3, 4, 6, 8, 11\ncheck 5: bits 6, 7, 11, 12, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r164",
+   "family": "prime",
+   "shown": {
+    "n": 19080759745511
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Is 19080759745511 a prime number?"
+  },
+  {
+   "id": "r165",
+   "family": "hidden",
+   "shown": {
+    "k": 4331
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 4331 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r166",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 0 1 1 0 0 1 0 0 1 0 0 1 0\n0 0 0 0 1 1 0 0 1 0 0 1 0 0\n0 1 1 1 1 0 0 0 1 1 1 1 0 1\n0 0 0 1 1 1 1 1 1 0 1 1 1 1\n1 0 0 0 1 0 0 1 1 0 0 0 1 0\n0 0 1 0 0 0 0 1 1 1 1 1 1 0\n1 0 0 1 0 0 1 0 1 0 0 0 0 0\n1 0 0 1 1 0 0 0 1 1 1 1 1 1\n0 0 0 1 0 0 1 1 0 0 0 1 0 0\n1 1 1 1 0 0 0 1 0 0 0 1 1 0\n1 1 0 0 1 0 1 0 1 0 1 1 1 0\n0 0 0 0 0 0 0 0 0 0 1 1 0 0\n0 1 1 1 0 0 1 0 1 1 0 0 1 0\n0 0 1 0 0 1 1 1 0 0 0 0 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r167",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n1 0 1 0 0 0\n1 1 0 1 1 1\n1 0 1 0 1 0\n0 1 0 1 1 0\n1 0 1 0 0 1\n0 0 1 0 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r168",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 0 1 1 1 1 0 1 0 1\n1 0 1 0 0 0 0 1 0 1\n1 0 1 1 0 0 0 0 0 1\n0 0 0 1 0 1 0 0 0 0\n0 0 0 0 0 1 1 0 1 1\n1 0 1 0 0 1 0 1 1 1\n0 0 1 0 0 1 0 1 0 0\n0 1 0 0 1 0 1 0 1 1\n1 1 0 1 1 0 0 0 0 1\n1 0 1 0 0 1 1 0 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r169",
+   "family": "prime",
+   "shown": {
+    "n": 102821
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 102821 a prime number?"
+  },
+  {
+   "id": "r170",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 0 0 0 0 0 0 0 0 0\n1 0 0 0 0 1 1 0 0 1\n1 1 0 0 1 1 0 1 0 1\n1 1 0 1 1 0 1 1 1 1\n0 0 0 1 1 1 1 1 1 0\n0 0 1 1 1 1 0 1 1 0\n1 1 0 1 1 0 1 1 1 0\n1 1 1 0 1 1 1 0 0 1\n0 1 1 0 0 1 0 0 1 1\n1 1 1 1 0 1 0 1 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r171",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "size": 14,
+   "prompt": "Here is a 14 by 14 matrix of bits, one row per line:\n\n1 1 0 0 1 0 1 1 0 1 0 0 0 1\n1 1 0 1 0 1 0 0 1 0 1 1 0 1\n1 0 0 0 1 0 1 0 1 1 0 0 1 0\n0 1 1 0 1 0 1 0 1 0 0 0 0 1\n1 1 0 1 0 1 1 0 0 0 1 1 1 0\n0 0 1 0 0 1 1 0 1 0 0 0 1 0\n0 1 1 0 1 1 0 1 0 1 0 0 0 0\n0 0 1 0 0 0 0 0 1 1 0 1 1 1\n1 0 1 1 1 1 0 1 0 0 1 0 1 0\n0 0 0 1 0 1 1 0 0 1 1 0 0 1\n0 0 1 1 1 1 1 0 0 0 0 0 0 1\n1 0 0 1 0 1 1 0 1 0 0 0 0 1\n0 0 0 1 1 0 1 1 0 0 0 1 1 1\n0 0 0 0 1 0 0 1 0 0 1 1 1 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r172",
+   "family": "prime",
+   "shown": {
+    "n": 14242307
+   },
+   "truth": true,
+   "size": 8,
+   "prompt": "Is 14242307 a prime number?"
+  },
+  {
+   "id": "r173",
+   "family": "hidden",
+   "shown": {
+    "k": 3939
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 3939 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r174",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Here is a 6 by 6 matrix of bits, one row per line:\n\n1 0 0 0 1 1\n1 0 0 1 1 0\n0 0 1 0 0 1\n1 1 1 1 1 1\n0 0 0 0 0 1\n1 1 1 0 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "r175",
+   "family": "prime",
+   "shown": {
+    "n": 7534883179
+   },
+   "truth": false,
+   "size": 10,
+   "prompt": "Is 7534883179 a prime number?"
+  },
+  {
+   "id": "r176",
+   "family": "hidden",
+   "shown": {
+    "k": 8633
+   },
+   "truth": true,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 8633 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r177",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      2,
+      3,
+      7,
+      11,
+      13
+     ],
+     [
+      0,
+      6,
+      8,
+      12,
+      13
+     ],
+     [
+      0,
+      5,
+      7,
+      12,
+      13
+     ],
+     [
+      0,
+      1,
+      6,
+      9,
+      11
+     ],
+     [
+      1,
+      2,
+      7,
+      8,
+      11
+     ],
+     [
+      0,
+      5,
+      8,
+      11,
+      13
+     ]
+    ]
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 0 1 1 0 1 0 0 0 1 1 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 2, 3, 7, 11, 13\ncheck 1: bits 0, 6, 8, 12, 13\ncheck 2: bits 0, 5, 7, 12, 13\ncheck 3: bits 0, 1, 6, 9, 11\ncheck 4: bits 1, 2, 7, 8, 11\ncheck 5: bits 0, 5, 8, 11, 13\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "r178",
+   "family": "hidden",
+   "shown": {
+    "k": 5191
+   },
+   "truth": false,
+   "size": null,
+   "prompt": "For this study a computer drew random bit number 5191 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "r179",
+   "family": "prime",
+   "shown": {
+    "n": 103777
+   },
+   "truth": false,
+   "size": 6,
+   "prompt": "Is 103777 a prime number?"
+  }
+ ]
+}

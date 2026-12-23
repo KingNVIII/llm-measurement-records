@@ -1,0 +1,6 @@
+{
+ "type": "object",
+ "properties": { "flip": { "type": "array", "items": { "type": "integer" } } },
+ "required": ["flip"],
+ "additionalProperties": false
+}

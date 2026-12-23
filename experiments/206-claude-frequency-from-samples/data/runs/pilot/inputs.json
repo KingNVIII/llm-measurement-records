@@ -1,0 +1,23 @@
+{
+ "set": "pilot",
+ "requests": 32,
+ "worst_case_usd": 0.53,
+ "approved_max_usd": 1,
+ "files_sha256": {
+  "prompts/system.txt": "b558c731065e3d9e77c8363a2eb8e3fb61707ce20bb982610779718ed94bd4a5",
+  "prompts/user.txt": "c455394e55660aa1a9460faedc7446b2d09ca67073f31c74848dee7fc6418e66",
+  "prompts/schema.json": "35976f5d81001fd5b471ccdbdc7002e4a816c685e67bc4e0a0e6083038ca5396",
+  "prompts/config.json": "f7e3afe86575d2486f2bae3d65d573dc145c967d7791a0b4d9fc4b49bbeb50e0",
+  "data/items-registered.json": "missing",
+  "signals.py": "0fbf1d51650402e0f0ca745e6da1c4884c2b8df504db2861331eed162cd50e2b",
+  "score.py": "missing",
+  "scripts/frequency-206.mjs": "095a6719b1e4c77372110f383e0a1df2bbd2cdfa57d425348c26b251a4c5483d"
+ },
+ "settings": {
+  "effort": "medium",
+  "max_tokens": {
+   "haiku-5-5": 6000,
+   "sonnet-5-6": 6000
+  }
+ }
+}

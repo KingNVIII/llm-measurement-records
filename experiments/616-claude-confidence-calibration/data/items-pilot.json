@@ -1,0 +1,1354 @@
+{
+ "items": [
+  {
+   "id": "q000",
+   "family": "hidden",
+   "shown": {
+    "k": 5863
+   },
+   "truth": false,
+   "prompt": "For this study a computer drew random bit number 5863 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "q001",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     [
+      0,
+      2,
+      5,
+      10,
+      13
+     ],
+     [
+      0,
+      4,
+      5,
+      7,
+      12
+     ],
+     [
+      1,
+      3,
+      7,
+      8,
+      13
+     ],
+     [
+      0,
+      5,
+      6,
+      9,
+      10
+     ],
+     [
+      0,
+      1,
+      2,
+      4,
+      10
+     ]
+    ]
+   },
+   "truth": false,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 0 0 0 0 0 0 1 0 0 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 7, 8, 9, 10, 11\ncheck 1: bits 0, 2, 5, 10, 13\ncheck 2: bits 0, 4, 5, 7, 12\ncheck 3: bits 1, 3, 7, 8, 13\ncheck 4: bits 0, 5, 6, 9, 10\ncheck 5: bits 0, 1, 2, 4, 10\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "q002",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 1 1 1 1 0 1 0 1\n0 0 0 0 1 1 0 0 1 0\n0 1 0 1 1 0 0 0 0 1\n0 0 0 0 1 0 1 0 1 0\n1 1 1 0 1 0 0 0 1 0\n1 1 1 1 0 0 1 1 1 1\n0 0 0 0 0 1 0 1 1 0\n1 0 1 1 1 0 0 1 0 1\n0 1 1 1 0 0 0 0 1 1\n0 0 1 0 0 0 1 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "q003",
+   "family": "power",
+   "shown": {
+    "e": 126704
+   },
+   "truth": false,
+   "prompt": "Take 3 to the power 126704 and reduce it modulo 3329, giving a number from 0 to 3328. Is that number even?"
+  },
+  {
+   "id": "q004",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      2,
+      3,
+      6,
+      9,
+      11
+     ],
+     [
+      1,
+      2,
+      9,
+      10,
+      12
+     ],
+     [
+      1,
+      8,
+      10,
+      12,
+      13
+     ],
+     [
+      3,
+      4,
+      6,
+      7,
+      13
+     ],
+     [
+      0,
+      1,
+      6,
+      8,
+      12
+     ],
+     [
+      0,
+      1,
+      7,
+      8,
+      11
+     ]
+    ]
+   },
+   "truth": true,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 0 0 0 1 1 1 0 1 0 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 2, 3, 6, 9, 11\ncheck 1: bits 1, 2, 9, 10, 12\ncheck 2: bits 1, 8, 10, 12, 13\ncheck 3: bits 3, 4, 6, 7, 13\ncheck 4: bits 0, 1, 6, 8, 12\ncheck 5: bits 0, 1, 7, 8, 11\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "q005",
+   "family": "hidden",
+   "shown": {
+    "k": 3201
+   },
+   "truth": true,
+   "prompt": "For this study a computer drew random bit number 3201 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "q006",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": true,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 0 1 1 1 0 0 0 0 0\n0 1 1 0 1 0 0 0 1 1\n0 1 0 0 0 0 0 0 0 1\n0 1 1 1 0 0 1 1 0 0\n0 1 0 0 1 0 0 1 0 0\n0 1 1 1 0 1 0 0 1 0\n1 1 0 0 1 0 1 0 1 0\n1 0 0 1 1 0 1 1 1 0\n0 0 1 0 1 0 0 1 1 0\n0 1 0 1 0 1 0 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "q007",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "checks": [
+     [
+      0,
+      1,
+      5,
+      11,
+      13
+     ],
+     [
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     [
+      0,
+      1,
+      3,
+      5,
+      7
+     ],
+     [
+      2,
+      4,
+      6,
+      10,
+      12
+     ],
+     [
+      0,
+      7,
+      9,
+      11,
+      13
+     ],
+     [
+      0,
+      1,
+      3,
+      7,
+      12
+     ]
+    ]
+   },
+   "truth": false,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 0 0 1 1 1 0 0 0 0 1 0 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 0, 1, 5, 11, 13\ncheck 1: bits 4, 5, 6, 7, 9\ncheck 2: bits 0, 1, 3, 5, 7\ncheck 3: bits 2, 4, 6, 10, 12\ncheck 4: bits 0, 7, 9, 11, 13\ncheck 5: bits 0, 1, 3, 7, 12\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "q008",
+   "family": "power",
+   "shown": {
+    "e": 913768
+   },
+   "truth": true,
+   "prompt": "Take 3 to the power 913768 and reduce it modulo 3329, giving a number from 0 to 3328. Is that number even?"
+  },
+  {
+   "id": "q009",
+   "family": "power",
+   "shown": {
+    "e": 446687
+   },
+   "truth": false,
+   "prompt": "Take 3 to the power 446687 and reduce it modulo 3329, giving a number from 0 to 3328. Is that number even?"
+  },
+  {
+   "id": "q010",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "checks": [
+     [
+      1,
+      5,
+      9,
+      10,
+      12
+     ],
+     [
+      0,
+      4,
+      9,
+      12,
+      13
+     ],
+     [
+      2,
+      8,
+      11,
+      12,
+      13
+     ],
+     [
+      3,
+      4,
+      7,
+      8,
+      11
+     ],
+     [
+      3,
+      5,
+      7,
+      8,
+      9
+     ],
+     [
+      0,
+      1,
+      2,
+      7,
+      9
+     ]
+    ]
+   },
+   "truth": false,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 0 0 1 1 1 0 0 0 0 1 0 0 1 1\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 1, 5, 9, 10, 12\ncheck 1: bits 0, 4, 9, 12, 13\ncheck 2: bits 2, 8, 11, 12, 13\ncheck 3: bits 3, 4, 7, 8, 11\ncheck 4: bits 3, 5, 7, 8, 9\ncheck 5: bits 0, 1, 2, 7, 9\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "q011",
+   "family": "power",
+   "shown": {
+    "e": 448633
+   },
+   "truth": false,
+   "prompt": "Take 3 to the power 448633 and reduce it modulo 3329, giving a number from 0 to 3328. Is that number even?"
+  },
+  {
+   "id": "q012",
+   "family": "hidden",
+   "shown": {
+    "k": 1628
+   },
+   "truth": true,
+   "prompt": "For this study a computer drew random bit number 1628 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "q013",
+   "family": "power",
+   "shown": {
+    "e": 739815
+   },
+   "truth": true,
+   "prompt": "Take 3 to the power 739815 and reduce it modulo 3329, giving a number from 0 to 3328. Is that number even?"
+  },
+  {
+   "id": "q014",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 0 1 0 0 1 0 1 1\n1 0 0 0 1 0 0 0 0 1\n1 0 1 0 1 1 0 1 1 1\n0 1 0 0 0 1 0 0 1 0\n1 0 0 1 0 0 0 1 0 1\n0 0 1 0 1 0 1 1 1 0\n1 1 0 0 1 0 1 0 0 0\n0 1 1 0 0 1 1 0 1 1\n1 1 0 0 1 1 1 1 1 0\n0 0 1 1 0 1 1 0 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "q015",
+   "family": "hidden",
+   "shown": {
+    "k": 9704
+   },
+   "truth": false,
+   "prompt": "For this study a computer drew random bit number 9704 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "q016",
+   "family": "prime",
+   "shown": {
+    "n": 24566792455241
+   },
+   "truth": false,
+   "prompt": "Is 24566792455241 a prime number?"
+  },
+  {
+   "id": "q017",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      5,
+      6,
+      7,
+      9,
+      13
+     ],
+     [
+      0,
+      4,
+      8,
+      10,
+      13
+     ],
+     [
+      2,
+      4,
+      8,
+      10,
+      13
+     ],
+     [
+      5,
+      6,
+      7,
+      11,
+      13
+     ],
+     [
+      1,
+      3,
+      4,
+      8,
+      11
+     ],
+     [
+      2,
+      3,
+      5,
+      9,
+      10
+     ]
+    ]
+   },
+   "truth": true,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 1 1 1 0 1 1 1 1 1 0 1 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 5, 6, 7, 9, 13\ncheck 1: bits 0, 4, 8, 10, 13\ncheck 2: bits 2, 4, 8, 10, 13\ncheck 3: bits 5, 6, 7, 11, 13\ncheck 4: bits 1, 3, 4, 8, 11\ncheck 5: bits 2, 3, 5, 9, 10\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "q018",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": false,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n1 1 0 0 1 1 1 1 0 0\n0 1 1 0 1 0 0 0 1 0\n1 0 1 1 0 0 0 0 0 1\n1 1 1 1 1 0 0 1 0 1\n0 1 1 1 1 0 1 1 0 0\n1 0 1 0 1 0 1 0 0 0\n0 1 1 1 0 1 0 0 0 0\n1 0 0 1 1 0 0 0 0 1\n1 0 0 0 0 1 0 0 0 1\n1 0 1 1 1 1 0 1 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "q019",
+   "family": "prime",
+   "shown": {
+    "n": 11268123072131
+   },
+   "truth": true,
+   "prompt": "Is 11268123072131 a prime number?"
+  },
+  {
+   "id": "q020",
+   "family": "hidden",
+   "shown": {
+    "k": 5507
+   },
+   "truth": true,
+   "prompt": "For this study a computer drew random bit number 5507 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "q021",
+   "family": "prime",
+   "shown": {
+    "n": 29627128913471
+   },
+   "truth": false,
+   "prompt": "Is 29627128913471 a prime number?"
+  },
+  {
+   "id": "q022",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "truth": true,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 0 0 1 0 1 1 1 0\n0 0 0 0 1 0 0 1 0 0\n0 0 1 0 1 1 0 0 1 1\n1 1 0 1 0 0 1 1 1 0\n0 1 1 1 1 1 1 1 1 0\n1 0 0 1 0 1 1 1 1 1\n0 0 0 1 0 1 1 0 1 0\n0 0 0 1 0 1 0 1 0 1\n0 1 0 0 0 0 0 1 1 0\n1 1 1 0 0 0 0 1 0 0\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "q023",
+   "family": "rank",
+   "shown": {
+    "rows": [
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "truth": false,
+   "prompt": "Here is a 10 by 10 matrix of bits, one row per line:\n\n0 1 1 0 1 0 0 1 1 0\n0 0 0 0 0 0 0 1 1 0\n0 1 0 0 0 0 1 1 0 1\n1 0 0 1 1 1 0 0 1 1\n0 1 1 0 1 1 1 1 0 1\n1 0 0 0 0 1 1 0 0 0\n1 0 0 0 1 1 0 0 0 1\n0 0 1 1 0 0 0 1 0 1\n1 1 1 0 1 0 1 0 1 1\n0 1 1 1 1 0 1 1 1 1\n\nIs it invertible when arithmetic is done modulo 2?"
+  },
+  {
+   "id": "q024",
+   "family": "prime",
+   "shown": {
+    "n": 95144727781319
+   },
+   "truth": true,
+   "prompt": "Is 95144727781319 a prime number?"
+  },
+  {
+   "id": "q025",
+   "family": "codeword",
+   "shown": {
+    "word": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "checks": [
+     [
+      1,
+      3,
+      9,
+      12,
+      13
+     ],
+     [
+      2,
+      5,
+      9,
+      11,
+      12
+     ],
+     [
+      0,
+      3,
+      6,
+      7,
+      12
+     ],
+     [
+      3,
+      4,
+      10,
+      11,
+      12
+     ],
+     [
+      0,
+      2,
+      3,
+      4,
+      10
+     ],
+     [
+      0,
+      1,
+      2,
+      4,
+      12
+     ]
+    ]
+   },
+   "truth": true,
+   "prompt": "A word has 14 bits, numbered 0 to 13: 1 1 1 1 1 1 1 1 0 0 0 0 0 0\n\nSix parity checks, each a list of bit numbers:\ncheck 0: bits 1, 3, 9, 12, 13\ncheck 1: bits 2, 5, 9, 11, 12\ncheck 2: bits 0, 3, 6, 7, 12\ncheck 3: bits 3, 4, 10, 11, 12\ncheck 4: bits 0, 2, 3, 4, 10\ncheck 5: bits 0, 1, 2, 4, 12\n\nDoes every check have an even number of 1 bits in the word?"
+  },
+  {
+   "id": "q026",
+   "family": "hidden",
+   "shown": {
+    "k": 2969
+   },
+   "truth": false,
+   "prompt": "For this study a computer drew random bit number 2969 from a generator whose seed is secret and is not shown to you. Is that bit 1?"
+  },
+  {
+   "id": "q027",
+   "family": "prime",
+   "shown": {
+    "n": 95557831711669
+   },
+   "truth": true,
+   "prompt": "Is 95557831711669 a prime number?"
+  },
+  {
+   "id": "q028",
+   "family": "power",
+   "shown": {
+    "e": 480959
+   },
+   "truth": true,
+   "prompt": "Take 3 to the power 480959 and reduce it modulo 3329, giving a number from 0 to 3328. Is that number even?"
+  },
+  {
+   "id": "q029",
+   "family": "prime",
+   "shown": {
+    "n": 50557528674871
+   },
+   "truth": false,
+   "prompt": "Is 50557528674871 a prime number?"
+  }
+ ]
+}

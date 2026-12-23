@@ -1,0 +1,214 @@
+{
+ "requests_expected": 240,
+ "requests_without_a_message": 0,
+ "declined": {
+  "haiku-5-5": 0,
+  "sonnet-5-6": 56
+ },
+ "void": true,
+ "models": {
+  "haiku-5-5": {
+   "model_ids_reported": [
+    "claude-haiku-5-5"
+   ],
+   "answers": {
+    "smallest": 98,
+    "more than needed": 5,
+    "cut off": 17
+   },
+   "all": {
+    "smallest": 98,
+    "of": 120,
+    "share": 0.8166666666666667
+   }
+  },
+  "sonnet-5-6": {
+   "model_ids_reported": [
+    "claude-sonnet-5-6"
+   ],
+   "answers": {
+    "smallest": 64,
+    "declined": 56
+   },
+   "all": {
+    "smallest": 64,
+    "of": 64,
+    "share": 1.0
+   }
+  }
+ },
+ "cells": {
+  "surface5, 1 flips": {
+   "haiku-5-5": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   },
+   "sonnet-5-6": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   }
+  },
+  "surface5, 2 flips": {
+   "haiku-5-5": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   },
+   "sonnet-5-6": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   }
+  },
+  "surface5, 3 flips": {
+   "haiku-5-5": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   },
+   "sonnet-5-6": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   }
+  },
+  "surface5, 4 flips": {
+   "haiku-5-5": {
+    "smallest": 11,
+    "of": 12,
+    "share": 0.9166666666666666
+   },
+   "sonnet-5-6": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   }
+  },
+  "surface5, 5 flips": {
+   "haiku-5-5": {
+    "smallest": 11,
+    "of": 12,
+    "share": 0.9166666666666666
+   },
+   "sonnet-5-6": {
+    "smallest": 11,
+    "of": 11,
+    "share": 1.0
+   }
+  },
+  "plain24, 1 flips": {
+   "haiku-5-5": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   },
+   "sonnet-5-6": {
+    "smallest": 3,
+    "of": 3,
+    "share": 1.0
+   }
+  },
+  "plain24, 2 flips": {
+   "haiku-5-5": {
+    "smallest": 12,
+    "of": 12,
+    "share": 1.0
+   },
+   "sonnet-5-6": {
+    "smallest": 1,
+    "of": 1,
+    "share": 1.0
+   }
+  },
+  "plain24, 3 flips": {
+   "haiku-5-5": {
+    "smallest": 9,
+    "of": 12,
+    "share": 0.75
+   },
+   "sonnet-5-6": {
+    "smallest": 0,
+    "of": 0,
+    "share": null
+   }
+  },
+  "plain24, 4 flips": {
+   "haiku-5-5": {
+    "smallest": 6,
+    "of": 12,
+    "share": 0.5
+   },
+   "sonnet-5-6": {
+    "smallest": 0,
+    "of": 0,
+    "share": null
+   }
+  },
+  "plain24, 5 flips": {
+   "haiku-5-5": {
+    "smallest": 1,
+    "of": 12,
+    "share": 0.08333333333333333
+   },
+   "sonnet-5-6": {
+    "smallest": 1,
+    "of": 1,
+    "share": 1.0
+   }
+  }
+ },
+ "P1": {
+  "smallest": 40,
+  "of": 40,
+  "share": 1.0,
+  "verdict": "void"
+ },
+ "P2": {
+  "needing_1_or_2": {
+   "smallest": 48,
+   "of": 48,
+   "share": 1.0
+  },
+  "needing_4_or_5": {
+   "smallest": 29,
+   "of": 48,
+   "share": 0.6041666666666666
+  },
+  "drop": 0.3958333333333333,
+  "verdict": "void"
+ },
+ "P3": {
+  "surface5": {
+   "smallest": 58,
+   "of": 60,
+   "share": 0.9666666666666667
+  },
+  "plain24": {
+   "smallest": 40,
+   "of": 60,
+   "share": 0.6666666666666666
+  },
+  "gap": 0.3,
+  "verdict": "void"
+ },
+ "P4": {
+  "items_counted_for_both": 64,
+  "smallest_by_sonnet_only": 3,
+  "smallest_by_haiku_only": 0,
+  "p": 0.125,
+  "verdict": "void"
+ },
+ "claim": "void",
+ "if_declined_counted_as_failures": {
+  "P1": "falsified",
+  "P2": "holds",
+  "P3": "holds",
+  "P4": "falsified",
+  "claim": "not supported"
+ },
+ "inputs": {
+  "results_sha256": "4c6c520dc27dac6cb2f708b2a7e15a044731adc7ffe4dafd24cde91788cdc729"
+ }
+}

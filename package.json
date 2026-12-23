@@ -1,0 +1,9 @@
+{
+  "name": "llm-measurement-records",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pre-registered measurements of language models: records, prompts, data and code",
+  "scripts": { "test": "node --test \"scripts/*.test.mjs\"" },
+  "dependencies": { "@anthropic-ai/sdk": "1.21.0" }
+}

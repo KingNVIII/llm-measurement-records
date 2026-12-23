@@ -1,0 +1,202 @@
+{
+ "requests_expected": 360,
+ "requests_without_a_message": 0,
+ "void": false,
+ "cells": {
+  "32 samples, 20 dB": {
+   "bound_hz": 0.30471788735579075,
+   "bin_hz": 31.25,
+   "fit": {
+    "median_abs_in_bounds": 0.6188680227144477,
+    "missed": 0
+   },
+   "haiku-5-5": {
+    "missed": 2,
+    "no_answer": 0,
+    "median_abs_in_bounds": 3.5984103510133547,
+    "rms_of_the_rest_in_bounds": 9.602969567502532,
+    "within_near_of_the_fit": 12
+   },
+   "sonnet-5-6": {
+    "missed": 0,
+    "no_answer": 0,
+    "median_abs_in_bounds": 1.3438659724030546,
+    "rms_of_the_rest_in_bounds": 2.4386766736411967,
+    "within_near_of_the_fit": 25
+   }
+  },
+  "64 samples, 20 dB": {
+   "bound_hz": 0.10769457199961237,
+   "bin_hz": 15.625,
+   "fit": {
+    "median_abs_in_bounds": 0.6128826568116122,
+    "missed": 0
+   },
+   "haiku-5-5": {
+    "missed": 9,
+    "no_answer": 1,
+    "median_abs_in_bounds": 9.192663860566327,
+    "rms_of_the_rest_in_bounds": 10.266968764272159,
+    "within_near_of_the_fit": 8
+   },
+   "sonnet-5-6": {
+    "missed": 0,
+    "no_answer": 0,
+    "median_abs_in_bounds": 1.6574651506173994,
+    "rms_of_the_rest_in_bounds": 3.8681957440872266,
+    "within_near_of_the_fit": 21
+   }
+  },
+  "128 samples, 20 dB": {
+   "bound_hz": 0.03807229476469731,
+   "bin_hz": 7.8125,
+   "fit": {
+    "median_abs_in_bounds": 0.8078215244925699,
+    "missed": 0
+   },
+   "haiku-5-5": {
+    "missed": 5,
+    "no_answer": 0,
+    "median_abs_in_bounds": 23.06138900810737,
+    "rms_of_the_rest_in_bounds": 45.55401125139829,
+    "within_near_of_the_fit": 4
+   },
+   "sonnet-5-6": {
+    "missed": 0,
+    "no_answer": 0,
+    "median_abs_in_bounds": 2.1143984227250896,
+    "rms_of_the_rest_in_bounds": 9.463303971534762,
+    "within_near_of_the_fit": 16
+   }
+  },
+  "32 samples, 0 dB": {
+   "bound_hz": 3.047178873557908,
+   "bin_hz": 31.25,
+   "fit": {
+    "median_abs_in_bounds": 0.5564207813138752,
+    "missed": 0
+   },
+   "haiku-5-5": {
+    "missed": 14,
+    "no_answer": 0,
+    "median_abs_in_bounds": 6.942323006886646,
+    "rms_of_the_rest_in_bounds": 3.2424830344812463,
+    "within_near_of_the_fit": 10
+   },
+   "sonnet-5-6": {
+    "missed": 1,
+    "no_answer": 0,
+    "median_abs_in_bounds": 1.2769188030818965,
+    "rms_of_the_rest_in_bounds": 1.6658553310463158,
+    "within_near_of_the_fit": 27
+   }
+  },
+  "64 samples, 0 dB": {
+   "bound_hz": 1.0769457199961237,
+   "bin_hz": 15.625,
+   "fit": {
+    "median_abs_in_bounds": 0.9006735104032023,
+    "missed": 0
+   },
+   "haiku-5-5": {
+    "missed": 17,
+    "no_answer": 0,
+    "median_abs_in_bounds": 18.30407942943583,
+    "rms_of_the_rest_in_bounds": 3.985219710820464,
+    "within_near_of_the_fit": 5
+   },
+   "sonnet-5-6": {
+    "missed": 0,
+    "no_answer": 0,
+    "median_abs_in_bounds": 0.9550156344032987,
+    "rms_of_the_rest_in_bounds": 2.05594571716693,
+    "within_near_of_the_fit": 23
+   }
+  },
+  "128 samples, 0 dB": {
+   "bound_hz": 0.38072294764697306,
+   "bin_hz": 7.8125,
+   "fit": {
+    "median_abs_in_bounds": 0.4813175249818886,
+    "missed": 0
+   },
+   "haiku-5-5": {
+    "missed": 17,
+    "no_answer": 0,
+    "median_abs_in_bounds": 141.60165635718178,
+    "rms_of_the_rest_in_bounds": 6.751654680885876,
+    "within_near_of_the_fit": 4
+   },
+   "sonnet-5-6": {
+    "missed": 1,
+    "no_answer": 0,
+    "median_abs_in_bounds": 1.6403003912941645,
+    "rms_of_the_rest_in_bounds": 4.318814099124484,
+    "within_near_of_the_fit": 19
+   }
+  }
+ },
+ "models": {
+  "haiku-5-5": {
+   "model_ids_reported": [
+    "claude-haiku-5-5"
+   ],
+   "no_usable_answer": {
+    "cut off": 1
+   },
+   "missed": 64
+  },
+  "sonnet-5-6": {
+   "model_ids_reported": [
+    "claude-sonnet-5-6"
+   ],
+   "no_usable_answer": {},
+   "missed": 2
+  }
+ },
+ "P1": {
+  "cells": {
+   "32 samples": {
+    "missed": 0,
+    "median_abs_in_bounds": 1.3438659724030546
+   },
+   "64 samples": {
+    "missed": 0,
+    "median_abs_in_bounds": 1.6574651506173994
+   },
+   "128 samples": {
+    "missed": 0,
+    "median_abs_in_bounds": 2.1143984227250896
+   }
+  },
+  "verdict": "falsified"
+ },
+ "P2": {
+  "missed_by_haiku_only": 63,
+  "missed_by_sonnet_only": 1,
+  "p": 3.5236570605778894e-18,
+  "verdict": "holds"
+ },
+ "P3": {
+  "median_abs_in_bounds": {
+   "64 samples": 9.192663860566327,
+   "128 samples": 23.06138900810737
+  },
+  "verdict": "holds"
+ },
+ "P4": {
+  "median_hz_at_32": 0.4094999999999942,
+  "median_hz_at_128": 0.08050000000000068,
+  "ratio": 5.086956521739015,
+  "verdict": "holds"
+ },
+ "P5": {
+  "within_near_of_the_fit": 69,
+  "of": 90,
+  "verdict": "holds"
+ },
+ "claim": "not supported",
+ "inputs": {
+  "results_sha256": "2105d78fed4e072978f282733909bca9b4633a94b7894a32ddc3744dc7bfa2b6"
+ }
+}
